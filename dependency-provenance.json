@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "5af8dde8a9fbd1dc46dc4b3de049609c1a43086db2cea593d33ea737d0d02157",
+  "lock_sha256": "d520b2e21857843b1a36fac5ceb2e90a36ffe65f229a2c05fd09cb4dc149f8df",
   "native_tools": [
     {
       "artifact_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
@@ -3525,19 +3525,19 @@
       "license_files": [
         {
           "bytes": 1077,
-          "path": "virtualenv-21.14.10.dist-info/licenses/LICENSE",
+          "path": "virtualenv-21.14.13.dist-info/licenses/LICENSE",
           "sha256": "38ef740a641ff08df082680e98ab30d09badccee9e5fb686bce21212f3a663f0"
         },
         {
           "bytes": 2846,
-          "path": "virtualenv-21.14.10.dist-info/licenses/THIRD-PARTY-NOTICES.md",
-          "sha256": "0e51b915e26da42c998b274c1a81804c5f9eea5ca49d69da2f96418872590825"
+          "path": "virtualenv-21.14.13.dist-info/licenses/THIRD-PARTY-NOTICES.md",
+          "sha256": "edcfad5b7c374e6af94d1c3ddb069bed087ba6f573664fb5fb2da5c9cc240d24"
         }
       ],
       "license_label": null,
-      "metadata_sha256": "7c4b48b8b8fbdd6c78d456272a17dc2a1c25f3af610e37b1149093404ac341a6",
+      "metadata_sha256": "04bde9388cb7cc849a66229330fa04a83052f86e653ea4a9ee71da387f850a19",
       "name": "virtualenv",
-      "official_metadata_sha256": "7c4b48b8b8fbdd6c78d456272a17dc2a1c25f3af610e37b1149093404ac341a6",
+      "official_metadata_sha256": "04bde9388cb7cc849a66229330fa04a83052f86e653ea4a9ee71da387f850a19",
       "requires_dist": [
         "distlib<1,>=0.4.3",
         "filelock<5,>=3.24.2; python_version >= '3.10'",
@@ -3549,13 +3549,13 @@
       ],
       "role": "transitive",
       "source_artifact": {
-        "bytes": 5494519,
-        "filename": "virtualenv-21.14.10-py3-none-any.whl",
+        "bytes": 5557094,
+        "filename": "virtualenv-21.14.13-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "bf4a0f9671731d097e017e41280aa05e1e1adcd536b0e804fceb3179947ad50e",
-        "url": "https://files.pythonhosted.org/packages/1f/83/6fb5c79de3fe1f174c5c7f0f7bb79e3fd7a464b14871f7abfdb66dd10396/virtualenv-21.14.10-py3-none-any.whl"
+        "sha256": "5fbb04138a4861580b78ba9110d529a26bc48fcc93c8ec36bc0202eeed96a788",
+        "url": "https://files.pythonhosted.org/packages/bb/a9/c10d8a44a29fb94a18b43fdf11f38caca53ae7c9406f11a72b1cb8f624f1/virtualenv-21.14.13-py3-none-any.whl"
       },
-      "version": "21.14.10"
+      "version": "21.14.13"
     },
     {
       "license_classifiers": [
@@ -3647,14 +3647,14 @@
   "python": "3.13.16",
   "schema_revision": "experiment_ledger.local-development-provenance.v1",
   "security_audit": {
-    "produced_at": "2026-10-13T10:16:05.080220+00:00",
+    "produced_at": "2026-11-26T13:23:56.800493+00:00",
     "producer": "pip-audit",
-    "sha256": "3bf24d1cc9e4d4448e1f48d85cc49636fa0fe980a022ad2c5ff93d850d695418",
+    "sha256": "0182e69f7e6a0b4f7ef36b264ad6d4fed89f4d132b83c1f998841f835c28b0b3",
     "version": "2.10.1"
   },
   "source_selection": {
     "path": "dependency-source-selections.json",
-    "sha256": "8dc35fc114c73379e155290a67f4dd7ddd61f8d6f5189fc6d10aba6a06e3f0ae"
+    "sha256": "bf7175d8eef40f17d7999b21e6ce9b57cf0c8b090b4da1256a7b3c00ad570bc7"
   },
   "supported_range": ">=3.13.16,<3.14"
 }

@@ -18,6 +18,7 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - Supervise native validation children with owned process groups, finite deadlines and repository-local output spools.
 - Verify native tool archives and executable bytes before explicitly bootstrapping missing validation dependencies.
 - Expose strict bounded JSON decoding for original in-memory bytes.
+- Move virtualenv to 21.14.13 in the development lock, which fixes PYSEC-2026-4402 (GHSA-cx6f-vjhg-g3cc, CVE-2026-115586): its bash activation script could copy an unescaped `--prompt` value into PS1. virtualenv is a transitive development tool only. The source selection records the new wheel, its metadata and licence files and a fresh audit observation of the new lock, and the development provenance is regenerated from it. No other package moves.
 
 - Wire all foundation validators, reviewed native gates, complete profile and workflow execution contracts.
 - Verify ShellCheck alongside Actionlint before native workflow analysis.
