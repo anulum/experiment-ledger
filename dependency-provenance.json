@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "d520b2e21857843b1a36fac5ceb2e90a36ffe65f229a2c05fd09cb4dc149f8df",
+  "lock_sha256": "b27bb8d9735709ce0cef62cb2b6b21df2984c1736fd0d28e4b2a7698a6e360b8",
   "native_tools": [
     {
       "artifact_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
@@ -85,6 +85,36 @@
         "url": "https://files.pythonhosted.org/packages/ed/c9/d7977eaacb9df673210491da99e6a247e93df98c715fc43fd136ce1d3d33/arrow-1.4.0-py3-none-any.whl"
       },
       "version": "1.4.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "license_files": [
+        {
+          "bytes": 1281,
+          "path": "ast_serialize-0.13.1.dist-info/licenses/LICENSE",
+          "sha256": "db90b8fd0ae1748117ab467680a5193bfd057a3119846cb53ee3b64f16577b3b"
+        },
+        {
+          "bytes": 20731,
+          "path": "ast_serialize-0.13.1.dist-info/licenses/crates/LICENSE",
+          "sha256": "2597d854122b77ddc71971564ca2350a37608575ce324adc5650a2b2051c8f18"
+        }
+      ],
+      "license_label": null,
+      "metadata_sha256": "f6005532f49c7c552572bfab83625c00b7d6fb886067d416da0601c28111acf7",
+      "name": "ast-serialize",
+      "official_metadata_sha256": "9b0729d3fb981e4e2b4bb8c95faddafb64aac14fa31568f1b7c373c9a681cc34",
+      "requires_dist": [],
+      "role": "transitive",
+      "source_artifact": {
+        "bytes": 1313260,
+        "filename": "ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "kind": "bdist_wheel",
+        "sha256": "9f99786e0d62082a5b121b3437f3167562133711df22128de1e9886f57f0b226",
+        "url": "https://files.pythonhosted.org/packages/c5/fa/da311559dd3dae9af5825cf21660775a929b970f72e3786af3f2cd667944/ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      },
+      "version": "0.13.1"
     },
     {
       "license_classifiers": [],
@@ -475,31 +505,29 @@
       "license_files": [
         {
           "bytes": 10174,
-          "path": "coverage-7.16.2.dist-info/licenses/LICENSE.txt",
+          "path": "coverage-7.17.3.dist-info/licenses/LICENSE.txt",
           "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
         },
         {
           "bytes": 681,
-          "path": "coverage-7.16.2.dist-info/licenses/NOTICE.txt",
+          "path": "coverage-7.17.3.dist-info/licenses/NOTICE.txt",
           "sha256": "80e177ab397d5f332954693a52abc1b34b06c5792dd57297608b6d68a2f6af11"
         }
       ],
       "license_label": "Apache-2.0",
-      "metadata_sha256": "a5447449aa5b0b5a8b7c6a800434623a70c316750fcdde7ebd5b0b41fe756f99",
+      "metadata_sha256": "ac6938a9d5c0b269d71e8bb739da11ef9fabf4f25f944b4d9cd5025d4873354c",
       "name": "coverage",
-      "official_metadata_sha256": "0d31972356705dff010938f4de1bc47ed0277a05e45dbc303c5c0cb6a055add6",
-      "requires_dist": [
-        "tomli; python_full_version <= \"3.11.0a6\" and extra == \"toml\""
-      ],
+      "official_metadata_sha256": "a520c0deb6f5c0aa8f27aa99e85ae6eeda4c8d9d796202d72bf1b3a1651edbf7",
+      "requires_dist": [],
       "role": "direct",
       "source_artifact": {
-        "bytes": 257955,
-        "filename": "coverage-7.16.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+        "bytes": 262996,
+        "filename": "coverage-7.17.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "4358b9c8c0125b460407f3017c6cce8156e904b32772c5630d27112f52bdbfe5",
-        "url": "https://files.pythonhosted.org/packages/1d/56/6785397d07c29c8e70fbb9a07e97d062b43c21ffc5f12385917847f09f63/coverage-7.16.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+        "sha256": "222bc51858b0f64cb15d51380541712f8d5dc9bb5ce4fd9828bf466503d6debb",
+        "url": "https://files.pythonhosted.org/packages/f9/81/287400710ece16ca6421593c6426b1dcf43809466bfe8fe143857fc8e34f/coverage-7.17.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
       },
-      "version": "7.16.2"
+      "version": "7.17.3"
     },
     {
       "license_classifiers": [
@@ -1689,12 +1717,12 @@
       "license_files": [
         {
           "bytes": 12842,
-          "path": "mypy-1.20.2.dist-info/licenses/LICENSE",
+          "path": "mypy-2.4.1.dist-info/licenses/LICENSE",
           "sha256": "fdf1cd17f50e1305ed8cfd37467312d27a984648dba622cef70573b5512e4e1b"
         },
         {
           "bytes": 12657,
-          "path": "mypy-1.20.2.dist-info/licenses/mypy/typeshed/LICENSE",
+          "path": "mypy-2.4.1.dist-info/licenses/mypy/typeshed/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         },
         {
@@ -1704,32 +1732,32 @@
         }
       ],
       "license_label": null,
-      "metadata_sha256": "ed6c2c85bc919e083f58fdd42031ec98ce43ffe4bc7310457d969eaee7036112",
+      "metadata_sha256": "31b8ffc60b1280a909871b810697a3dd069f1dac7d93e0faf87948aec167e6cf",
       "name": "mypy",
-      "official_metadata_sha256": "900dd3ebcaf5f4519fc3886d6eb77cf95bc749d470b8a08699db119b4c475425",
+      "official_metadata_sha256": "7a117664785380511fe56aa00829f566616544933e5ab9ea34b4d4a7ffd5da41",
       "requires_dist": [
         "typing_extensions>=4.6.0; python_version < \"3.15\"",
         "typing_extensions>=4.14.0; python_version >= \"3.15\"",
         "mypy_extensions>=1.0.0",
         "pathspec>=1.0.0",
         "tomli>=1.1.0; python_version < \"3.11\"",
-        "librt>=0.8.0; platform_python_implementation != \"PyPy\"",
+        "librt>=0.16.0; platform_python_implementation != \"PyPy\"",
+        "ast-serialize<1.0.0,>=0.12.1",
         "psutil>=4.0; extra == \"dmypy\"",
         "setuptools>=50; extra == \"mypyc\"",
         "lxml; extra == \"reports\"",
         "pip; extra == \"install-types\"",
-        "orjson; extra == \"faster-cache\"",
-        "ast-serialize<1.0.0,>=0.1.1; extra == \"native-parser\""
+        "orjson; extra == \"faster-cache\""
       ],
       "role": "direct",
       "source_artifact": {
-        "bytes": 14726046,
-        "filename": "mypy-1.20.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 15467623,
+        "filename": "mypy-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "bb9c2fa06887e21d6a3a868762acb82aec34e2c6fd0174064f27c93ede68ad15",
-        "url": "https://files.pythonhosted.org/packages/a1/32/4c49da27a606167391ff0c39aa955707a00edc500572e562f7c36c08a71f/mypy-1.20.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "1fb70621535c22fd4b1a0450d37ed1d6c5eb39656a1cebfb189084c12de54ba7",
+        "url": "https://files.pythonhosted.org/packages/a2/45/089b4724b85f0f408941be5298f817ee89181c1ce031a73d60ebb150c2c7/mypy-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "1.20.2"
+      "version": "2.4.1"
     },
     {
       "license_classifiers": [],
@@ -2382,14 +2410,14 @@
       "license_files": [
         {
           "bytes": 1092,
-          "path": "pre_commit-4.6.2.dist-info/LICENSE",
+          "path": "pre_commit-4.7.0.dist-info/licenses/LICENSE",
           "sha256": "ea2ca27cba7cc35822d95a46d59bcd3cc88e196592e6390d1949a359ffc990e8"
         }
       ],
       "license_label": "MIT",
-      "metadata_sha256": "9bc6183a5087af76ef837daba7a8eda0ba2d7b75dfeccfdaee0fe3687dd1905b",
+      "metadata_sha256": "6e8ac1ff53ee27dde25df4f3fbccdb4c2f869c06215b28e21f4a85249f1d507a",
       "name": "pre-commit",
-      "official_metadata_sha256": "69c5994b8ba41bc137d1ce23c495bebcabb059172c351a6f89bc00a5c2f84295",
+      "official_metadata_sha256": "a5e4b8131676e044f10f61201fc3695d3b4d26fb329cb2f7cea4e377be16f76a",
       "requires_dist": [
         "cfgv>=2.0.0",
         "identify>=1.0.0",
@@ -2399,13 +2427,13 @@
       ],
       "role": "direct",
       "source_artifact": {
-        "bytes": 226202,
-        "filename": "pre_commit-4.6.2-py2.py3-none-any.whl",
+        "bytes": 226261,
+        "filename": "pre_commit-4.7.0-py2.py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "e2dde9a75d3bce11bd3831c26d134df00a2803c1d818be6a0383c3dcda25dc4e",
-        "url": "https://files.pythonhosted.org/packages/45/e2/bbb7129c9e7999a6b8ee9cca3b66486c25c423ab5a75f34071798b74ce94/pre_commit-4.6.2-py2.py3-none-any.whl"
+        "sha256": "2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877",
+        "url": "https://files.pythonhosted.org/packages/eb/83/ce0a196e4f7b20b11ce3aa1fc72fb973f64b7628d51c1b8aebad37fb7f81/pre_commit-4.7.0-py2.py3-none-any.whl"
       },
-      "version": "4.6.2"
+      "version": "4.7.0"
     },
     {
       "license_classifiers": [
@@ -2533,39 +2561,45 @@
       "license_files": [
         {
           "bytes": 1091,
-          "path": "pytest-9.1.1.dist-info/licenses/LICENSE",
+          "path": "pytest-9.2.0.dist-info/licenses/LICENSE",
           "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
         }
       ],
       "license_label": null,
-      "metadata_sha256": "c5d032518012789cabc870d46589aca3aeda36cf9fa4399ee88bda3d10438451",
+      "metadata_sha256": "006823d1759e40b4546ff4296945eda3f0692e799f724bb235edd0512d42eead",
       "name": "pytest",
-      "official_metadata_sha256": "8ed48304ba7fd0ae974a041f117487b499d553b40e5ce55a9ece677e946f68dd",
+      "official_metadata_sha256": "9bfb2ab87f53ac4e1770fb14b2431e5a4a1db5d8bd39189f441b92d8b59e94cc",
       "requires_dist": [
         "colorama>=0.4; sys_platform == \"win32\"",
         "exceptiongroup>=1; python_version < \"3.11\"",
-        "iniconfig>=1.0.1",
-        "packaging>=22",
-        "pluggy<2,>=1.5",
-        "pygments>=2.7.2",
-        "tomli>=1; python_version < \"3.11\"",
+        "iniconfig>=2",
+        "packaging>=24",
+        "pluggy<2,>=1.6",
+        "pygments>=2.15",
+        "tomli>=2; python_version < \"3.11\"",
         "argcomplete; extra == \"dev\"",
-        "attrs>=19.2; extra == \"dev\"",
-        "hypothesis>=3.56; extra == \"dev\"",
+        "asynctest; python_version < \"3.11\" and extra == \"dev\"",
+        "attrs>=23.1; extra == \"dev\"",
+        "coverage>=7.5; extra == \"dev\"",
+        "hypothesis>=6.75; extra == \"dev\"",
         "mock; extra == \"dev\"",
+        "numpy>=1.26; extra == \"dev\"",
+        "pexpect>=4.9; extra == \"dev\"",
+        "pytest-xdist>=3.5; extra == \"dev\"",
+        "pyyaml; extra == \"dev\"",
         "requests; extra == \"dev\"",
         "setuptools; extra == \"dev\"",
         "xmlschema; extra == \"dev\""
       ],
       "role": "direct",
       "source_artifact": {
-        "bytes": 386536,
-        "filename": "pytest-9.1.1-py3-none-any.whl",
+        "bytes": 411776,
+        "filename": "pytest-9.2.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c",
-        "url": "https://files.pythonhosted.org/packages/24/25/1de2678b631f5a49215c6c96fff41ba892b0a34df68d6d80292b1b48aa7f/pytest-9.1.1-py3-none-any.whl"
+        "sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+        "url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl"
       },
-      "version": "9.1.1"
+      "version": "9.2.0"
     },
     {
       "license_classifiers": [
@@ -2880,28 +2914,28 @@
       "license_expression": null,
       "license_files": [
         {
-          "bytes": 6177,
-          "path": "reuse-6.2.0.dist-info/licenses/AUTHORS.rst",
-          "sha256": "3eeaec72ae9378f3c5cef1688a702154c3a44d799c6e89ba34d5395e968d80d8"
+          "bytes": 6643,
+          "path": "reuse-6.3.0.dist-info/licenses/AUTHORS.rst",
+          "sha256": "63b367f1bbf7796c580b10dfe6c7b6f60a24fb31c4d78d3cc25d494caf7bd89a"
         },
         {
           "bytes": 11358,
-          "path": "reuse-6.2.0.dist-info/licenses/LICENSES/Apache-2.0.txt",
+          "path": "reuse-6.3.0.dist-info/licenses/LICENSES/Apache-2.0.txt",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
         },
         {
           "bytes": 20131,
-          "path": "reuse-6.2.0.dist-info/licenses/LICENSES/CC-BY-SA-4.0.txt",
+          "path": "reuse-6.3.0.dist-info/licenses/LICENSES/CC-BY-SA-4.0.txt",
           "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
         },
         {
           "bytes": 7048,
-          "path": "reuse-6.2.0.dist-info/licenses/LICENSES/CC0-1.0.txt",
+          "path": "reuse-6.3.0.dist-info/licenses/LICENSES/CC0-1.0.txt",
           "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
         },
         {
           "bytes": 35149,
-          "path": "reuse-6.2.0.dist-info/licenses/LICENSES/GPL-3.0-or-later.txt",
+          "path": "reuse-6.3.0.dist-info/licenses/LICENSES/GPL-3.0-or-later.txt",
           "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
         },
         {
@@ -2921,9 +2955,9 @@
         }
       ],
       "license_label": "Apache-2.0 AND CC0-1.0 AND CC-BY-SA-4.0 AND GPL-3.0-or-later",
-      "metadata_sha256": "318d853f6fda36222b00244ae2690c510419a79b3c28544f9bd9f53c307c2f54",
+      "metadata_sha256": "a8e3c76cf70a11c555b7cb9e182e4fa83fdd927a1b5ea865cbd187c673fdafc7",
       "name": "reuse",
-      "official_metadata_sha256": "7184d4ddbab25ba44953cb274498c1a67f66613797777a4fe83a319d228dbbee",
+      "official_metadata_sha256": "1a84287fb84759aa73c656278ac840145ab4a3a4a5a446bb23f26ec52afc99a1",
       "requires_dist": [
         "Jinja2 (>=3.0.0)",
         "attrs (>=23.2)",
@@ -2934,17 +2968,17 @@
         "license-expression (>=21.6.14)",
         "python-debian (>=0.1.48)",
         "python-magic (>=0.4.12)",
-        "tomlkit (>=0.8)"
+        "tomlkit (>=0.11.7)"
       ],
       "role": "direct",
       "source_artifact": {
-        "bytes": 1615611,
-        "filename": "reuse-6.2.0.tar.gz",
-        "kind": "sdist",
-        "sha256": "4feae057a2334c9a513e6933cdb9be819d8b822f3b5b435a36138bd218897d23",
-        "url": "https://files.pythonhosted.org/packages/05/35/298d9410b3635107ce586725cdfbca4c219c08d77a3511551f5e479a78db/reuse-6.2.0.tar.gz"
+        "bytes": 348530,
+        "filename": "reuse-6.3.0-py3-none-any.whl",
+        "kind": "bdist_wheel",
+        "sha256": "be6b598aa6d5cdf44af0da265572a72f0adcd30033857af874fd8607188259c1",
+        "url": "https://files.pythonhosted.org/packages/b5/28/2206a2fa719f303b40b2bc2b50ccf06f59d64d22f2106258b2cf141e4db3/reuse-6.3.0-py3-none-any.whl"
       },
-      "version": "6.2.0"
+      "version": "6.3.0"
     },
     {
       "license_classifiers": [
@@ -3654,7 +3688,7 @@
   },
   "source_selection": {
     "path": "dependency-source-selections.json",
-    "sha256": "bf7175d8eef40f17d7999b21e6ce9b57cf0c8b090b4da1256a7b3c00ad570bc7"
+    "sha256": "8494c3c28813651728bcc9b1fbe1f3234e7fa6f8cab738c41c65fe3abba1e85c"
   },
   "supported_range": ">=3.13.16,<3.14"
 }

@@ -154,7 +154,7 @@ def test_real_dependency_advisory_audit_is_complete_and_preserved() -> None:
     assert outcome["status"] == "passed" and outcome["native_exit"] == 0, outcome
     report = cast(dict[str, Json], outcome["report"])
     dependencies = cast(list[Json], report["dependencies"])
-    assert len(dependencies) == 103
+    assert len(dependencies) == 104
     assert all(isinstance(item, dict) and item["vulns"] == [] for item in dependencies)
 
 

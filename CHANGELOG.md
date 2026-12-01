@@ -37,5 +37,6 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - Verify the selected CodeQL bundle before passing its local archive to the pinned analysis action.
 
 - Exercise native lint, formatting and strict-type failures through the public gate with reviewed configuration and restored source controls.
+- The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, mypy to 2.4.1, pre-commit to 4.7.0, pytest to 9.2.0 and reuse to 6.3.0 and adds ast-serialize 0.13.1. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 
 No runtime or release is available.
