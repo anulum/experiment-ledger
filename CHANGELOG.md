@@ -19,6 +19,7 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - Verify native tool archives and executable bytes before explicitly bootstrapping missing validation dependencies.
 - Expose strict bounded JSON decoding for original in-memory bytes.
 - Move virtualenv to 21.14.13 in the development lock, which fixes PYSEC-2026-4402 (GHSA-cx6f-vjhg-g3cc, CVE-2026-115586): its bash activation script could copy an unescaped `--prompt` value into PS1. virtualenv is a transitive development tool only. The source selection records the new wheel, its metadata and licence files and a fresh audit observation of the new lock, and the development provenance is regenerated from it. No other package moves.
+- Classify unearned service links in public documentation by their parsed host instead of by substrings. DOI and Shields hosts now match in any letter case, DOI resolver subdomains such as `dx.doi.org` are refused, and a service name that appears only in another host's path no longer refuses a link. The two support badges must use `https` on the Shields host. A link that cannot be parsed is refused as invalid wherever public text is checked, including rendered pages.
 
 - Wire all foundation validators, reviewed native gates, complete profile and workflow execution contracts.
 - Verify ShellCheck alongside Actionlint before native workflow analysis.

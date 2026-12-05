@@ -147,6 +147,16 @@ def test_additional_actual_document_is_enrolled(root: Path) -> None:
             "![unearned coverage](https://img.shields.io/badge/coverage-100-green)",
             "documentation_unearned_service",
         ),
+        ("[resolver DOI](https://dx.doi.org/10.1234/unissued)", "documentation_unearned_service"),
+        ("[capital DOI](https://DOI.ORG/10.1234/unissued)", "documentation_unearned_service"),
+        (
+            "![capital coverage](https://IMG.SHIELDS.IO/badge/coverage-100-green)",
+            "documentation_unearned_service",
+        ),
+        (
+            "![plain sponsor](http://img.shields.io/badge/GitHub%20Sponsors-anulum-green)",
+            "documentation_unearned_service",
+        ),
         ("```sh\npip install experiment-ledger\n```", "documentation_unavailable_api"),
         ("```python\nfrom experiment_ledger import append\n```", "documentation_unavailable_api"),
         ("Codex session status", "documentation_private_projection"),
@@ -191,6 +201,20 @@ def test_actual_local_fragments_and_external_links(root: Path) -> None:
         + "[cross-file](docs/ARCHITECTURE.md#input-and-ownership) "
         + "[external](https://example.invalid/) "
         + '<span hidden id="explicit-anchor"></span> [explicit](#explicit-anchor)\n'
+    )
+    assert _report(root, 0)["findings"] == []
+
+
+def test_service_hosts_are_read_from_the_parsed_link(root: Path) -> None:
+    """Service names outside a link's host and the earned support badges remain valid."""
+    path = root / "README.md"
+    path.write_text(
+        path.read_text()
+        + "\n[path mention](https://example.invalid/notes/doi.org/guide) "
+        + "[suffix look-alike](https://doi.org.example.invalid/) "
+        + "[shields mention](https://example.invalid/img.shields.io/badge/coverage-100-green) "
+        + "![sponsor](https://img.shields.io/badge/GitHub%20Sponsors-anulum-green) "
+        + "![coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-yellow)\n"
     )
     assert _report(root, 0)["findings"] == []
 

@@ -87,6 +87,20 @@ def _markdown(root: Path, name: str) -> Document:
     )
 
 
+def _unearned_service(link: str, name: str) -> bool:
+    try:
+        parsed = urlsplit(link)
+    except ValueError as error:
+        raise CheckFailure("documentation_link_invalid", name) from error
+    host = parsed.hostname or ""
+    if host == "doi.org" or host.endswith(".doi.org") or "/badge.svg" in link:
+        return True
+    return host == "img.shields.io" and not (
+        parsed.scheme == "https"
+        and parsed.path.startswith(("/badge/Buy%20Me%20a%20Coffee-", "/badge/GitHub%20Sponsors-"))
+    )
+
+
 def _projection(document: Document, name: str) -> None:
     text = " ".join(document.text)
     if re.search(
@@ -97,17 +111,7 @@ def _projection(document: Document, name: str) -> None:
     ):
         raise CheckFailure("documentation_private_projection", name)
     for link in document.links:
-        if (
-            "doi.org/" in link
-            or "/badge.svg" in link
-            or "img.shields.io" in link
-            and not link.startswith(
-                (
-                    "https://img.shields.io/badge/Buy%20Me%20a%20Coffee-",
-                    "https://img.shields.io/badge/GitHub%20Sponsors-",
-                )
-            )
-        ):
+        if _unearned_service(link, name):
             raise CheckFailure("documentation_unearned_service", name)
     if re.search(
         r"\bpip\s+install\s+(?:experiment[-_]ledger)\b|\bfrom experiment_ledger import\b", text
@@ -141,12 +145,10 @@ def verify(root: Path) -> None:
     names = maintained_sources(root)
     documents = {name: _markdown(root, name) for name in names if name.endswith(".md")}
     for name, document in documents.items():
+        # The projection has already parsed every link and refused any it cannot parse.
         _projection(document, name)
         for link in document.links:
-            try:
-                parsed = urlsplit(link)
-            except ValueError as error:
-                raise CheckFailure("documentation_link_invalid", name) from error
+            parsed = urlsplit(link)
             if parsed.scheme or parsed.netloc:
                 continue
             target = (root / name).parent / unquote(parsed.path) if parsed.path else root / name
