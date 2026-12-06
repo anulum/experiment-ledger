@@ -40,5 +40,6 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - Exercise native lint, formatting and strict-type failures through the public gate with reviewed configuration and restored source controls.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, mypy to 2.4.1, pre-commit to 4.7.0, pytest to 9.2.0 and reuse to 6.3.0 and adds ast-serialize 0.13.1. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 - Title the archive record "SC NEUROMORPHIC COMPUTING SYSTEMS Experiment Ledger", so it names the group the repository belongs to; only the title changes.
+- The development lock moves filelock from 4.2.1 to 4.3.0, which fixes the 30 security advisories pip-audit reports for 4.2.1 (filelock is a development tool dependency). The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 
 No runtime or release is available.

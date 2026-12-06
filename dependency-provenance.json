@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "b27bb8d9735709ce0cef62cb2b6b21df2984c1736fd0d28e4b2a7698a6e360b8",
+  "lock_sha256": "44c0f8f43372e7ef00b868b30cfba7e69c5c3e3ac68495da68204abac7e6a667",
   "native_tools": [
     {
       "artifact_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
@@ -696,31 +696,29 @@
       "version": "2.1.2"
     },
     {
-      "license_classifiers": [
-        "License :: OSI Approved :: MIT License"
-      ],
+      "license_classifiers": [],
       "license_expression": "MIT",
       "license_files": [
         {
           "bytes": 1088,
-          "path": "filelock-4.2.1.dist-info/licenses/LICENSE",
+          "path": "filelock-4.3.0.dist-info/licenses/LICENSE",
           "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
         }
       ],
       "license_label": null,
-      "metadata_sha256": "bfaf7126025d4e55327f6d9497b754e469b5ce54224d46e6118150dd13598037",
+      "metadata_sha256": "2c065c60af9331d77ce8ba03ec443eea00a2b6d93cf69fc92f17fbf587cdbf9f",
       "name": "filelock",
-      "official_metadata_sha256": "bfaf7126025d4e55327f6d9497b754e469b5ce54224d46e6118150dd13598037",
+      "official_metadata_sha256": "2572c0ee303ce6993c9a67c6172192c8ad53a18322d2d2870edbcc42fa4d2964",
       "requires_dist": [],
       "role": "transitive",
       "source_artifact": {
-        "bytes": 162455,
-        "filename": "filelock-4.2.1-py3-none-any.whl",
+        "bytes": 244553,
+        "filename": "filelock-4.3.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44",
-        "url": "https://files.pythonhosted.org/packages/28/00/db89d339bc4ecdc8087fa7b8607ba22ffc27bf96286f340c9620bea428b3/filelock-4.2.1-py3-none-any.whl"
+        "sha256": "f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979",
+        "url": "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl"
       },
-      "version": "4.2.1"
+      "version": "4.3.0"
     },
     {
       "license_classifiers": [],
@@ -3688,7 +3686,7 @@
   },
   "source_selection": {
     "path": "dependency-source-selections.json",
-    "sha256": "8494c3c28813651728bcc9b1fbe1f3234e7fa6f8cab738c41c65fe3abba1e85c"
+    "sha256": "b8f6cf3d93d141a4164a90949de6957caf31f400237b5cb699df17a6965eac1d"
   },
   "supported_range": ">=3.13.16,<3.14"
 }
