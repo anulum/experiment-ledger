@@ -8,11 +8,26 @@ Contact: www.anulum.li | protoscience@anulum.li
 EXPERIMENT-LEDGER — repository identity and validation foundation
 -->
 
+<p align="center">
+  <img src="docs/assets/experiment-ledger_header.png" width="1280" alt="Experiment Ledger: Queryable experiment configurations and evidence lineage">
+</p>
+
 # Experiment Ledger
+
+[![Repository validation](https://github.com/anulum/experiment-ledger/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/experiment-ledger/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![REUSE status](https://api.reuse.software/badge/github.com/anulum/experiment-ledger)](https://api.reuse.software/info/github.com/anulum/experiment-ledger)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17620/badge)](https://www.bestpractices.dev/projects/17620)
 
 Experiment Ledger is being developed as a local registry of experiment records and evidence references. Its purpose is to make the code, data, model, configuration and evidence behind a result traceable across tools.
 
-Experiment Ledger is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
+Experiment Ledger is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](docs/ecosystem.md), shared by every repository of the group, shows the whole programme and where this repository sits in it.
+
+<p align="center">
+  <a href="docs/ecosystem.md"><img src="docs/assets/sc_neurocore_group_map.svg" width="960" alt="Group map of the SC Neuromorphic Computing Systems programme: every repository and where it sits"></a>
+</p>
 
 The repository foundation is under construction. [Validation tools](docs/validation-tooling.md) cover metadata, source provenance, workflows, installed dependencies, documentation, native commands and source inventory. Complete foundation acceptance remains in progress. No Ledger runtime, Python distribution, Rust library, hosted service or qualified experiment result is available. Public capabilities, claims and qualified schema inventories are empty.
 
@@ -37,6 +52,31 @@ Development tools are described by the hash-locked development requirements. The
 ## Licence and citation
 
 Source is available under [AGPL-3.0-or-later](LICENSE). Commercial licensing enquiries go to protoscience@anulum.li. See [NOTICE](NOTICE.md), [contributors](CONTRIBUTORS.md) and [citation metadata](CITATION.cff).
+
+<!-- standards:start -->
+<!-- tier0v2:hand-written pending-regeneration -->
+## Standards
+
+**Implements:** REUSE · CycloneDX 1.6 · CFF 1.2.0 · OpenSSF Best Practices (passing)
+
+**Practices:** typed (mypy strict) · tested with 100 % statement and branch coverage · CodeQL · Bandit · Gitleaks · dependency-audited · hash-locked dependencies · independently reviewed. Details in [PRACTICES.md](PRACTICES.md); full statement with evidence in [COMPLIANCE.md](COMPLIANCE.md).
+<!-- standards:end -->
+
+<p align="center">
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/protoscience_logo.png" height="44" alt="PROTOSCIENCE">
+  </a>
+  <br><br>
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/brand/anulum_aaa_transparent.png" height="70" alt="ANULUM">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/fortis_studio_logo.jpg" height="70" alt="Fortis Studio">
+  </a>
+  <br>
+  <em>Developed by <a href="https://www.anulum.li">ANULUM</a> / Fortis Studio under PROTOSCIENCE</em>
+</p>
 
 ## Text and data mining reservation
 

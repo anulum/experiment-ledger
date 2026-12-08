@@ -19,6 +19,7 @@ theme:
   favicon: assets/anulum_logo.png
 nav:
   - Overview: index.md
+  - Group and project map: ecosystem.md
   - Architecture: ARCHITECTURE.md
   - Validation tooling: validation-tooling.md
   - Threat model: THREAT_MODEL.md

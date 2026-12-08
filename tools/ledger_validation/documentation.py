@@ -87,7 +87,20 @@ def _markdown(root: Path, name: str) -> Document:
     )
 
 
+# The public README carries its own CI status, the AGPL licence and the GitHub Sponsors badges; the repository is
+# public and its workflow runs on every push. Exactly these images are earned; every other badge stays refused.
+EARNED_BADGES = frozenset(
+    {
+        "https://github.com/anulum/experiment-ledger/actions/workflows/ci.yml/badge.svg?branch=main",
+        "https://img.shields.io/badge/License-AGPL_v3-blue.svg",
+        "https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white",
+    }
+)
+
+
 def _unearned_service(link: str, name: str) -> bool:
+    if link in EARNED_BADGES:
+        return False
     try:
         parsed = urlsplit(link)
     except ValueError as error:

@@ -19,6 +19,7 @@ from typing import cast
 
 import pytest
 
+from ledger_validation.documentation import EARNED_BADGES
 from ledger_validation.inputs import Json
 
 from .provenance_support import SOURCE, source_files
@@ -43,7 +44,8 @@ def _invoke(root: Path, *arguments: str) -> subprocess.CompletedProcess[str]:
         env=dict(os.environ),
         capture_output=True,
         text=True,
-        timeout=75,
+        # A whole-site build; the limit guards against a hang, not build speed.
+        timeout=300,
     )
 
 
@@ -162,6 +164,22 @@ def test_additional_actual_document_is_enrolled(root: Path) -> None:
         ("Codex session status", "documentation_private_projection"),
         ("Private details: .coordination/planning/", "documentation_private_projection"),
         ("[malformed](https://[invalid)", "documentation_link_invalid"),
+        (
+            "![other status](https://github.com/anulum/other/actions/workflows/ci.yml/badge.svg?branch=main)",
+            "documentation_unearned_service",
+        ),
+        (
+            "![own status, other branch](https://github.com/anulum/experiment-ledger/actions/workflows/ci.yml/badge.svg)",
+            "documentation_unearned_service",
+        ),
+        (
+            "![licence variant](https://img.shields.io/badge/License-AGPL_v3-red.svg)",
+            "documentation_unearned_service",
+        ),
+        (
+            "![sponsor variant](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa)",
+            "documentation_unearned_service",
+        ),
     ],
 )
 def test_received_public_content_refuses(root: Path, extra: str, code: str) -> None:
@@ -282,3 +300,11 @@ def test_public_help_arguments_and_human_output(root: Path) -> None:
     assert _invoke(root, "--unknown").returncode == 4
     result = _invoke(root)
     assert result.returncode == 0 and result.stdout == "documentation: passed\n"
+
+
+@pytest.mark.parametrize("image", sorted(EARNED_BADGES))
+def test_earned_badge_images_are_admitted(root: Path, image: str) -> None:
+    """The README's own CI status, licence and Sponsor badge images pass the public-content check."""
+    path = root / "README.md"
+    path.write_text(path.read_text() + "\n\n![badge](" + image + ")\n")
+    assert _report(root, 0)["findings"] == []
