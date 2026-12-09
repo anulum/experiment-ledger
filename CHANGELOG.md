@@ -49,5 +49,6 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - `codemeta.json` describes the repository in the CodeMeta vocabulary: name, version, DOI, licence, author, repository and keywords, read from `CITATION.cff`, `.zenodo.json` and `repository-domain.json`. A test fails when the files disagree, and the repository policy requires the file and its licence sidecar.
 - The documentation is published on GitHub Pages. The read-only documentation job uploads the site it built, and a new `pages` job of `docs.yml`, run after it and only for a push to `main`, deploys it with the pinned `actions/deploy-pages`; it is the only job that holds `pages: write` and `id-token: write`. The workflow policy expects exactly that upload and that job, and refuses any other permission, environment, condition, dependency, runner, action pin or input.
 - The Pages upload reads `.tool-cache/documentation`, the directory the documentation check renders the site into, instead of the `site_dir` of `mkdocs.yml`, which the check does not use; a test binds the two paths.
+- The open Dependabot updates are adopted: the development lock moves uv to 0.13.13. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 
 No runtime or release is available.

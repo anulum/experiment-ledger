@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "ce153ce53828bfb79e4951ca707c43da0b138874a783510112c9bfc735608ac5",
+  "lock_sha256": "7b497fcd38107630031e55836f8cd01260ac84d8f1513be6598b8e3ae5f794c8",
   "native_tools": [
     {
       "artifact_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
@@ -34,11 +34,11 @@
       "role": "shellcheck"
     },
     {
-      "artifact_sha256": "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee",
-      "artifact_url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz",
+      "artifact_sha256": "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9",
+      "artifact_url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz",
       "binary_relative_path": ".tool-cache/native/uv/uv",
-      "binary_sha256": "c08c4ed6732dbf98df97084193c0bf37e377ffac7ea84be32e6ffd00e04c4b33",
-      "bytes": 17324785,
+      "binary_sha256": "fda5e412160c585c039bea2c455e43e7d1897f9894a2a76e5f6530fd8be7f313",
+      "bytes": 17316400,
       "role": "uv"
     }
   ],
@@ -3525,29 +3525,29 @@
       "license_files": [
         {
           "bytes": 11357,
-          "path": "uv-0.13.12.dist-info/licenses/LICENSE-APACHE",
+          "path": "uv-0.13.13.dist-info/licenses/LICENSE-APACHE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         },
         {
-          "bytes": 1077,
-          "path": "uv-0.13.12.dist-info/licenses/LICENSE-MIT",
-          "sha256": "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c"
+          "bytes": 1108,
+          "path": "uv-0.13.13.dist-info/licenses/LICENSE-MIT",
+          "sha256": "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3"
         }
       ],
       "license_label": null,
-      "metadata_sha256": "0961b450d077c2a7961d33bf7135a075924cc65ec7f32ee34d1c5af8fec204e2",
+      "metadata_sha256": "60615349144472ae9ed416e73846bd3aafb956776731d358ff7eea22e0ee01fc",
       "name": "uv",
-      "official_metadata_sha256": "6b90c9574342a9e52ad2ac7399d6bac13a7933e70b69a325d68604bbc17e8b36",
+      "official_metadata_sha256": "338d0d0635da51143bdfcbb906232da73c317aa7111a41d769e031b7f354845a",
       "requires_dist": [],
       "role": "direct",
       "source_artifact": {
-        "bytes": 17871043,
-        "filename": "uv-0.13.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "bytes": 17864788,
+        "filename": "uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "b474962e22ab0a1ee00921698763df427e944c166e27b0699c7f87db4dc80f7a",
-        "url": "https://files.pythonhosted.org/packages/a7/96/b45e5b4fe983d24d331b0466184ac7047d2498e666731606322408f5cf09/uv-0.13.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        "sha256": "282acd989aab172885143c209d8ecf3b5cce1d38a8756f243567853039f26dde",
+        "url": "https://files.pythonhosted.org/packages/98/42/8826fee580a06e9f8dff54ea832cd742f802f1d0e8e8472b3326b2b487ef/uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
       },
-      "version": "0.13.12"
+      "version": "0.13.13"
     },
     {
       "license_classifiers": [
@@ -3686,7 +3686,7 @@
   },
   "source_selection": {
     "path": "dependency-source-selections.json",
-    "sha256": "213d973457e26a3e093d18f6a7a47c9d4a35b333f50942caf44eacbed4be6a74"
+    "sha256": "872b48a1a67d54615f9dec17c7b7c091fa29eacbff73a3e67d6e5e198982491f"
   },
   "supported_range": ">=3.13.16,<3.14"
 }
