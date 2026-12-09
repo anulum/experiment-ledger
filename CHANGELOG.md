@@ -46,5 +46,6 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - The source release v0.1.0 is archived on Zenodo. The README shows its DOI (10.5281/zenodo.24989016, all versions), `CITATION.cff` carries the version, the release date and both DOIs, and `COMPLIANCE.md` marks Semantic Versioning as implemented. The documentation policy accepts this one DOI and still refuses every other.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.18.0, markdown to 3.11.4, pyyaml to 6.0.4 and zizmor to 1.33.1. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves uv to 0.13.12. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
+- `codemeta.json` describes the repository in the CodeMeta vocabulary: name, version, DOI, licence, author, repository and keywords, read from `CITATION.cff`, `.zenodo.json` and `repository-domain.json`. A test fails when the files disagree, and the repository policy requires the file and its licence sidecar.
 
 No runtime or release is available.

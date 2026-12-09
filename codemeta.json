@@ -1,0 +1,28 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Experiment Ledger",
+  "description": "Architectural material and repository foundation for a planned local experiment registry with native Python and Rust storage and consumers. No Ledger runtime or qualified result is released.",
+  "version": "0.1.0",
+  "datePublished": "2026-12-08",
+  "identifier": "https://doi.org/10.5281/zenodo.24989016",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "codeRepository": "https://github.com/anulum/experiment-ledger",
+  "issueTracker": "https://github.com/anulum/experiment-ledger/issues",
+  "readme": "https://github.com/anulum/experiment-ledger/blob/main/README.md",
+  "url": "https://anulum.li/",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0009-3560-0851",
+      "givenName": "Miroslav",
+      "familyName": "Šotek"
+    }
+  ],
+  "keywords": [
+    "experiment provenance",
+    "evidence references",
+    "neuromorphic computing"
+  ],
+  "programmingLanguage": "Python"
+}
