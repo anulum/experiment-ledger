@@ -23,7 +23,7 @@ from .metadata import inventory_bytes
 from .native_tools import NATIVE_SOURCES
 
 SELECTIONS = "dependency-source-selections.json"
-SELECTION_SHA256 = "b8f6cf3d93d141a4164a90949de6957caf31f400237b5cb699df17a6965eac1d"
+SELECTION_SHA256 = "8a1ecd883be1825b0afc5df005e67e4554c79e0e4d98f3ae02e892f1b8eb92f8"
 PROVENANCE = "dependency-provenance.json"
 
 
