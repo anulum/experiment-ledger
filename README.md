@@ -20,6 +20,7 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/experiment-ledger)](https://api.reuse.software/info/github.com/anulum/experiment-ledger)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17620/badge)](https://www.bestpractices.dev/projects/17620)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989016.svg)](https://doi.org/10.5281/zenodo.24989016)
 
 Experiment Ledger is being developed as a local registry of experiment records and evidence references. Its purpose is to make the code, data, model, configuration and evidence behind a result traceable across tools.
 

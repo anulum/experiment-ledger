@@ -24,6 +24,8 @@ from ledger_validation.inputs import Json
 
 from .provenance_support import SOURCE, source_files
 
+ARCHIVE_DOI = "10.5281/zenodo.24989016"
+
 
 def _invoke(root: Path, *arguments: str) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
@@ -308,3 +310,16 @@ def test_earned_badge_images_are_admitted(root: Path, image: str) -> None:
     path = root / "README.md"
     path.write_text(path.read_text() + "\n\n![badge](" + image + ")\n")
     assert _report(root, 0)["findings"] == []
+
+
+@pytest.mark.parametrize(
+    ("doi", "refused"),
+    [(ARCHIVE_DOI, False), (ARCHIVE_DOI + "0", True), ("10.5281/zenodo.1", True)],
+    ids=["archive", "longer", "other"],
+)
+def test_only_the_archived_release_doi_is_earned(root: Path, doi: str, refused: bool) -> None:
+    """Accept the concept DOI of the archived release and refuse every other DOI."""
+    path = root / "README.md"
+    path.write_text(path.read_text() + "\n\n[Archive](https://doi.org/" + doi + ")\n")
+    refusal = [{"code": "documentation_unearned_service", "location": "README.md"}]
+    assert _report(root, 2 if refused else 0)["findings"] == (refusal if refused else [])

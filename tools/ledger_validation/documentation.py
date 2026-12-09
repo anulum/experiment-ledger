@@ -96,10 +96,13 @@ EARNED_BADGES = frozenset(
         "https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white",
     }
 )
+# The archived v0.1.0 release has a Zenodo concept DOI (all versions). Its resolver link is the
+# one DOI the public documents may cite; every other DOI stays an unearned service claim.
+ARCHIVE_DOI_LINK = "https://doi.org/10.5281/zenodo.24989016"
 
 
 def _unearned_service(link: str, name: str) -> bool:
-    if link in EARNED_BADGES:
+    if link in EARNED_BADGES or link == ARCHIVE_DOI_LINK:
         return False
     try:
         parsed = urlsplit(link)
