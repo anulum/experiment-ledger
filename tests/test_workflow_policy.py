@@ -10,6 +10,7 @@
 
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -252,3 +253,59 @@ def test_help_arguments_and_human_reports(root: Path) -> None:
     assert invalid.returncode == 4 and "unexpected-value" not in invalid.stderr
     human = _invoke(root)
     assert human.returncode == 0 and human.stdout == "workflow_policy: passed\n"
+
+
+def test_only_the_docs_pages_job_publishes(root: Path) -> None:
+    """The reviewed cohort passes, and only docs.yml grants Pages and identity-token writes."""
+    assert _report(root, 0)["findings"] == []
+    writers = {
+        path.name
+        for path in (root / ".github/workflows").iterdir()
+        if re.search(r"(?m)^\s+(pages|id-token|contents): write", path.read_text())
+    }
+    assert writers == {"docs.yml"}
+    docs = (root / ".github/workflows/docs.yml").read_text()
+    assert docs.count("pages: write") == docs.count("id-token: write") == 1
+
+
+@pytest.mark.parametrize(
+    ("old", "new"),
+    [
+        ("      pages: write", "      pages: write\n      contents: write"),
+        ("      id-token: write", "      id-token: write\n      actions: write"),
+        ("name: github-pages", "name: production"),
+        ("github.event_name == 'push' && ", ""),
+        ("      - documentation\n", "      - unknown\n"),
+        ("timeout-minutes: 10", "timeout-minutes: 600"),
+        ("ubuntu-24.04\n    timeout-minutes: 10", "self-hosted\n    timeout-minutes: 10"),
+        ("deploy-pages@368f82528645a54fb793d4d04e342629a3f51346", "deploy-pages@v5"),
+        ("retention-days: '7'", "retention-days: '90'"),
+        ("path: .tool-cache/site", "path: ."),
+        (
+            "        id: deployment\n",
+            "        id: deployment\n        with:\n          token: replacement\n",
+        ),
+    ],
+)
+def test_pages_deployment_contract_refuses_drift(root: Path, old: str, new: str) -> None:
+    """A changed permission, environment, condition, dependency, runner, pin or input is refused."""
+    assert _report(root, 0)["findings"] == []
+    path = root / ".github/workflows/docs.yml"
+    original = path.read_text()
+    assert original.count(old) == 1
+    path.write_text(original.replace(old, new))
+    assert _report(root, 2)["findings"] == [
+        {"code": "workflow_policy_mismatch", "location": ".github/workflows/docs.yml"}
+    ]
+
+
+def test_pages_job_cannot_move_to_another_workflow(root: Path) -> None:
+    """The deployment job belongs to the documentation workflow only."""
+    assert _report(root, 0)["findings"] == []
+    docs = (root / ".github/workflows/docs.yml").read_text()
+    pages = docs[docs.index("  pages:\n") :]
+    ci = root / ".github/workflows/ci.yml"
+    ci.write_text(ci.read_text() + pages)
+    assert _report(root, 2)["findings"] == [
+        {"code": "workflow_policy_mismatch", "location": ".github/workflows/ci.yml"}
+    ]

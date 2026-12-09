@@ -29,7 +29,7 @@ SOURCE_DISPOSITIONS = {
         "ELINFRA-SAST-NATIVE-001",
     ),
     "tools/ledger_validation/workflows.py": (
-        "534ce8483be7dbd557fa4c05c2c216cda502975011848656dc34543ca003473b",
+        "6cfabdc0e2954dccea3a5c60e881b891e3da68be6221f72e99cfb745797b2bc5",
         "ELINFRA-SAST-WORKFLOW-001",
     ),
 }

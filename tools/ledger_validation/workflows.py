@@ -156,6 +156,25 @@ def _expected_jobs(stem: str) -> dict[str, Json]:
         )
     }
     jobs[job]["env"] = dict(DEVELOPMENT_ENVIRONMENT)
+    if stem == "docs":
+        # The read-only documentation job uploads the site it built; the one job that publishes deploys it after
+        # that job, for a push to main only.
+        # The pins stay inline so that no reviewed source-pattern finding above this point moves.
+        upload_pages = "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
+        deploy_pages = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
+        cast(list[Json], jobs[job]["steps"]).append(
+            _action(upload_pages, {"path": ".tool-cache/site", "retention-days": "7"})
+        )
+        jobs["pages"] = {
+            **_job([{"id": "deployment", "uses": deploy_pages}], "10"),
+            "needs": [job],
+            "if": "github.event_name == 'push' && github.ref == 'refs/heads/main'",
+            "permissions": {"pages": "write", "id-token": "write"},
+            "environment": {
+                "name": "github-pages",
+                "url": "${{ steps.deployment.outputs.page_url }}",
+            },
+        }
     if stem == "ci":
         jobs["ci-gate"] = {
             **_job(
