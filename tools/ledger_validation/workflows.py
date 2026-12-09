@@ -163,7 +163,7 @@ def _expected_jobs(stem: str) -> dict[str, Json]:
         upload_pages = "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
         deploy_pages = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
         cast(list[Json], jobs[job]["steps"]).append(
-            _action(upload_pages, {"path": ".tool-cache/site", "retention-days": "7"})
+            _action(upload_pages, {"path": ".tool-cache/documentation", "retention-days": "7"})
         )
         jobs["pages"] = {
             **_job([{"id": "deployment", "uses": deploy_pages}], "10"),

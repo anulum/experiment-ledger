@@ -280,7 +280,7 @@ def test_only_the_docs_pages_job_publishes(root: Path) -> None:
         ("ubuntu-24.04\n    timeout-minutes: 10", "self-hosted\n    timeout-minutes: 10"),
         ("deploy-pages@368f82528645a54fb793d4d04e342629a3f51346", "deploy-pages@v5"),
         ("retention-days: '7'", "retention-days: '90'"),
-        ("path: .tool-cache/site", "path: ."),
+        ("path: .tool-cache/documentation", "path: ."),
         (
             "        id: deployment\n",
             "        id: deployment\n        with:\n          token: replacement\n",
@@ -309,3 +309,12 @@ def test_pages_job_cannot_move_to_another_workflow(root: Path) -> None:
     assert _report(root, 2)["findings"] == [
         {"code": "workflow_policy_mismatch", "location": ".github/workflows/ci.yml"}
     ]
+
+
+def test_pages_upload_reads_the_rendered_documentation() -> None:
+    """The Pages upload reads the directory the documentation check renders the site into."""
+    renderer = (SOURCE / "tools/ledger_validation/documentation.py").read_text()
+    rendered = re.search(r'root / "(\.tool-cache/[a-z]+)"', renderer)
+    assert rendered is not None
+    docs = (WORKFLOWS / "docs.yml").read_text()
+    assert re.findall(r"(?m)^ +path: (\S+)$", docs) == [rendered.group(1)]
