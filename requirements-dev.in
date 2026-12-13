@@ -25,7 +25,7 @@ pytest-cov==7.1.0
 PyYAML==6.0.4
 reuse==6.3.0
 ruff==0.16.10
-types-jsonschema==4.26.0.20260518
+types-jsonschema==4.26.0.20261006
 types-Markdown==3.10.2.20260712
 types-PyYAML==6.0.12.20260906
 uv==0.13.13
