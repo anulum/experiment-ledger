@@ -323,3 +323,10 @@ def test_new_python_module_uses_the_existing_qualified_source_scope(root: Path) 
     path = root / "tools/additional_inventory_check.py"
     path.write_bytes((SOURCE / "tools/check_repository_inventory.py").read_bytes())
     assert _report(root, 0)["findings"] == []
+
+
+def test_missing_maintainers_document_is_refused(root: Path) -> None:
+    """Refuse a checkout that does not name its maintainers and bus factor."""
+    (root / "MAINTAINERS.md").unlink(missing_ok=True)
+    findings = cast(list[Json], _report(root, 3)["findings"])
+    assert {"code": "required_source_unavailable", "location": "MAINTAINERS.md"} in findings

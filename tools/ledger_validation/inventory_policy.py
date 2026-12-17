@@ -39,6 +39,7 @@ REQUIRED_FILES = (
     "GOVERNANCE.md",
     "LICENSE",
     "LICENSES/LicenseRef-Owner-Supplied-Emblem.txt",
+    "MAINTAINERS.md",
     "Makefile",
     "NOTICE.md",
     "README.md",
