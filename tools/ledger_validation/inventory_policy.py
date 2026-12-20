@@ -46,6 +46,7 @@ REQUIRED_FILES = (
     "REUSE.toml",
     "ROADMAP.md",
     "SECURITY.md",
+    "SECURITY-INSIGHTS.yml",
     "SUPPORT.md",
     "VALIDATION.md",
     "docs/ARCHITECTURE.md",

@@ -330,3 +330,10 @@ def test_missing_maintainers_document_is_refused(root: Path) -> None:
     (root / "MAINTAINERS.md").unlink(missing_ok=True)
     findings = cast(list[Json], _report(root, 3)["findings"])
     assert {"code": "required_source_unavailable", "location": "MAINTAINERS.md"} in findings
+
+
+def test_missing_security_insights_is_refused(root: Path) -> None:
+    """Refuse a checkout without its OpenSSF Security Insights document."""
+    (root / "SECURITY-INSIGHTS.yml").unlink(missing_ok=True)
+    findings = cast(list[Json], _report(root, 3)["findings"])
+    assert {"code": "required_source_unavailable", "location": "SECURITY-INSIGHTS.yml"} in findings
