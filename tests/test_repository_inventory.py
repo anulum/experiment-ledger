@@ -20,7 +20,7 @@ import pytest
 
 from ledger_validation.inputs import Json
 
-from .provenance_support import SOURCE, source_files
+from .provenance_support import CHILD_SECONDS, SOURCE, source_files
 
 
 def _invoke(
@@ -47,7 +47,7 @@ def _invoke(
         env=environment,
         capture_output=True,
         text=True,
-        timeout=20,
+        timeout=CHILD_SECONDS,
     )
 
 

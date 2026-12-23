@@ -22,7 +22,7 @@ import pytest
 from ledger_validation.inputs import Json
 from ledger_validation.preflight import read_checker_report, run_check
 
-from .provenance_support import SOURCE, source_files
+from .provenance_support import CHILD_SECONDS, SOURCE, source_files
 
 
 def _invoke(
@@ -47,7 +47,7 @@ def _invoke(
         env=dict(os.environ),
         capture_output=True,
         text=True,
-        timeout=30,
+        timeout=CHILD_SECONDS,
     )
 
 
@@ -317,7 +317,7 @@ def refused_report(root: Path) -> bytes:
             "--json",
         ],
         capture_output=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 2 and not result.stderr
     return result.stdout

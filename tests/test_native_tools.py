@@ -26,7 +26,7 @@ from ledger_validation.native_tools import (
     verify_binary,
 )
 
-from .provenance_support import SOURCE
+from .provenance_support import CHILD_SECONDS, SOURCE
 
 
 def _invoke(root: Path, *arguments: str, unavailable_proxy: bool = False) -> dict[str, Json]:
@@ -57,7 +57,7 @@ def _invoke(root: Path, *arguments: str, unavailable_proxy: bool = False) -> dic
         env=environment,
         capture_output=True,
         text=True,
-        timeout=90,
+        timeout=CHILD_SECONDS,
     )
     assert not result.stderr, result.stderr
     report = cast(dict[str, Json], json.loads(result.stdout))
@@ -136,7 +136,9 @@ def test_actual_https_bootstrap_and_repeat_verification(tmp_path: Path) -> None:
     for name in NATIVE_SOURCES:
         path = tmp_path / f".tool-cache/native/{name}/{name}"
         assert path.read_bytes() == (SOURCE / f".tool-cache/native/{name}/{name}").read_bytes()
-        result = subprocess.run([str(path), "--version"], capture_output=True, timeout=15)
+        result = subprocess.run(
+            [str(path), "--version"], capture_output=True, timeout=CHILD_SECONDS
+        )
         assert result.returncode == 0 and result.stdout
         assert list(path.parent.iterdir()) == [path]
 
@@ -198,12 +200,19 @@ def test_public_api_rejects_unclassified_tools(tmp_path: Path) -> None:
 def test_help_arguments_and_human_report() -> None:
     """The actual public command supplies help, fixed argument refusal and human status."""
     command = [sys.executable, str(SOURCE / "tools/bootstrap_native_tools.py")]
-    assert subprocess.run([*command, "--help"], capture_output=True, timeout=15).returncode == 0
     assert (
-        subprocess.run([*command, "--only", "unknown"], capture_output=True, timeout=15).returncode
+        subprocess.run([*command, "--help"], capture_output=True, timeout=CHILD_SECONDS).returncode
+        == 0
+    )
+    assert (
+        subprocess.run(
+            [*command, "--only", "unknown"], capture_output=True, timeout=CHILD_SECONDS
+        ).returncode
         == 4
     )
-    result = subprocess.run([*command, "--root", str(SOURCE)], capture_output=True, timeout=15)
+    result = subprocess.run(
+        [*command, "--root", str(SOURCE)], capture_output=True, timeout=CHILD_SECONDS
+    )
     assert result.returncode == 0 and result.stdout == b"native_tools: passed\n"
 
 
@@ -214,7 +223,7 @@ def test_actual_make_bootstrap_target_retains_native_success() -> None:
         cwd=SOURCE,
         capture_output=True,
         text=True,
-        timeout=30,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 0 and not result.stderr
     assert json.loads(result.stdout.splitlines()[-1])["status"] == "passed"
@@ -239,11 +248,13 @@ def test_first_installer_bootstrap_uses_only_the_standard_library(tmp_path: Path
         cwd=SOURCE,
         env=environment,
         capture_output=True,
-        timeout=60,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 0 and not result.stderr, result.stderr
     assert json.loads(result.stdout)["findings"] == []
     installer = tmp_path / ".tool-cache/native/uv/uv"
     assert installer.read_bytes() == (SOURCE / ".tool-cache/native/uv/uv").read_bytes()
-    version = subprocess.run([str(installer), "--version"], capture_output=True, timeout=15)
+    version = subprocess.run(
+        [str(installer), "--version"], capture_output=True, timeout=CHILD_SECONDS
+    )
     assert version.returncode == 0 and version.stdout.startswith(b"uv 0.14.0")

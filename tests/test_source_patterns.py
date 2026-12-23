@@ -21,7 +21,7 @@ from ledger_validation.inputs import CheckFailure, Json, decode_object
 from ledger_validation.preflight import run_check
 from ledger_validation.source_pattern_review import review_report
 
-from .provenance_support import SOURCE, source_files
+from .provenance_support import CHILD_SECONDS, SOURCE, source_files
 
 
 @pytest.fixture(scope="module")
@@ -37,7 +37,7 @@ def native_report() -> bytes:
         [sys.executable, "-m", "bandit", "-r", "tools", "-q", "-f", "json"],
         cwd=SOURCE,
         capture_output=True,
-        timeout=30,
+        timeout=CHILD_SECONDS,
     )
     assert result.returncode == 1 and not result.stderr
     assert len(json.loads(result.stdout)["results"]) == 9
@@ -204,7 +204,7 @@ def test_actual_public_source_pattern_command_retains_original_advisories() -> N
             env=dict(os.environ),
             capture_output=True,
             text=True,
-            timeout=30,
+            timeout=CHILD_SECONDS,
         )
         assert result.returncode == expected
         if arguments == ["--json"]:

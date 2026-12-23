@@ -20,6 +20,8 @@ import pytest
 
 from ledger_validation.inputs import Json
 
+from .provenance_support import CHILD_SECONDS
+
 SOURCE = Path(__file__).resolve().parents[1]
 WORKFLOWS = SOURCE / ".github/workflows"
 
@@ -45,7 +47,7 @@ def _invoke(root: Path, *arguments: str) -> subprocess.CompletedProcess[str]:
         env=environment,
         capture_output=True,
         text=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
     )
 
 

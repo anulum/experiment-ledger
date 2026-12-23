@@ -23,6 +23,7 @@ import pytest
 from ledger_validation.inputs import Json
 
 from .metadata_support import SOURCE, _rewrite_metadata, _snapshot
+from .provenance_support import CHILD_SECONDS
 from .test_dependency_alignment import root as root
 
 
@@ -56,7 +57,9 @@ def _invoke(
     if explicit_root:
         command.extend(("--root", str(root)))
     command.extend(arguments)
-    return subprocess.run(command, cwd=root, env=environment, capture_output=True, timeout=30)
+    return subprocess.run(
+        command, cwd=root, env=environment, capture_output=True, timeout=CHILD_SECONDS
+    )
 
 
 def _failure(

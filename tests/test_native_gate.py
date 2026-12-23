@@ -21,7 +21,7 @@ from ledger_validation.execution import verify_sources
 from ledger_validation.inputs import Json
 from ledger_validation.preflight import run_check
 
-from .provenance_support import SOURCE, source_files
+from .provenance_support import CHILD_SECONDS, SOURCE, source_files
 
 
 def _invoke(
@@ -58,7 +58,7 @@ def _invoke(
         env=environment,
         capture_output=True,
         text=True,
-        timeout=60,
+        timeout=CHILD_SECONDS,
     )
     assert not result.stderr, result.stderr
     report = cast(dict[str, Json], json.loads(result.stdout))

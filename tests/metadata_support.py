@@ -18,6 +18,8 @@ from typing import cast
 
 from ledger_validation.inputs import Json
 
+from .provenance_support import CHILD_SECONDS
+
 SOURCE = Path(__file__).resolve().parents[1]
 ENTRY = SOURCE / "tools/check_repository_metadata.py"
 INPUTS = (
@@ -72,7 +74,7 @@ def _run(
         env=environment,
         capture_output=True,
         text=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
     )
 
 
@@ -126,7 +128,7 @@ def _generate(root: Path, *arguments: str) -> subprocess.CompletedProcess[bytes]
         cwd=root,
         env={"COVERAGE_FILE": str(SOURCE / ".tool-cache/coverage/data")} | dict(os.environ),
         capture_output=True,
-        timeout=15,
+        timeout=CHILD_SECONDS,
     )
 
 

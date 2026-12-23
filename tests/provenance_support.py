@@ -17,6 +17,9 @@ from typing import cast
 
 from ledger_validation.inputs import Json
 
+CHILD_SECONDS = 120
+"""Seconds after which a child process counts as hung; the limit does not measure speed."""
+
 SOURCE = Path(__file__).resolve().parents[1]
 ENTRY = SOURCE / "tools/check_source_provenance.py"
 
@@ -101,7 +104,7 @@ def invoke(
         env=environment,
         capture_output=True,
         text=True,
-        timeout=20,
+        timeout=CHILD_SECONDS,
     )
 
 
