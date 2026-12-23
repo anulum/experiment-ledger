@@ -82,7 +82,7 @@ def _received_distribution(root: Path, *, metadata: bytes | None = None) -> Path
 def test_regeneration_without_existing_outputs_preserves_all_original_identities(
     root: Path,
 ) -> None:
-    """Two native runs reproduce all104packages/191licences without reading either output."""
+    """Two native runs reproduce all104packages/193licences without reading either output."""
     expected = (root / "dependency-provenance.json").read_bytes()
     (root / "dependency-provenance.json").unlink()
     (root / "capability-inventory.json").unlink()
@@ -94,7 +94,7 @@ def test_regeneration_without_existing_outputs_preserves_all_original_identities
     assert _snapshot(root) == before
     value = json.loads(first.stdout)
     assert len(value["packages"]) == 104
-    assert sum(len(item["license_files"]) for item in value["packages"]) == 191
+    assert sum(len(item["license_files"]) for item in value["packages"]) == 193
     sources = json.loads((root / "dependency-source-selections.json").read_text())
     assert value["security_audit"] == sources["security_audit"]
     for original in sources["native_tools"]:

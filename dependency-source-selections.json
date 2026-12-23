@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "7b497fcd38107630031e55836f8cd01260ac84d8f1513be6598b8e3ae5f794c8",
+  "lock_sha256": "fb5b204d022b859fe77b5c6d298ec5d1cd1eee09289b5e9ff43d574041635f55",
   "native_tools": [
     {
       "artifact_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
@@ -96,7 +96,7 @@
       "license_files": [
         {
           "bytes": 1531,
-          "path": "babel-2.18.0.dist-info/licenses/LICENSE",
+          "path": "babel-2.19.0.dist-info/licenses/LICENSE",
           "sha256": "86bad5758c7859ba06251f8f12eee885eca31369923dfb2b87a7c13c3634d870"
         },
         {
@@ -105,37 +105,37 @@
           "sha256": "b4c0ae8ef04f7059f96ce5bbe0467f9fe6f6d81bbe13517701dfeb961fb4d0b6"
         }
       ],
-      "metadata_sha256": "11399bc03a6b81fd20e8b82823392052a8db969a8ef150382b0cf5996afcf41a",
+      "metadata_sha256": "b5d8437153fa57ba2af8ede4252955e84dea502346fcf853fb26f2fd367f7ea5",
       "name": "babel",
-      "official_metadata_sha256": "c72603e0cf0564154f772ad24d9d7493784e3bd7f160188215cb76aab2f7d2e6",
+      "official_metadata_sha256": "ffa6997c5fb9645478d6442abdb059b7d23bd62580ac25d569fffdb8193575b7",
       "source_artifact": {
-        "bytes": 10196845,
-        "filename": "babel-2.18.0-py3-none-any.whl",
+        "bytes": 10983582,
+        "filename": "babel-2.19.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "e2b422b277c2b9a9630c1d7903c2a00d0830c409c59ac8cae9081c92f1aeba35",
-        "url": "https://files.pythonhosted.org/packages/77/f5/21d2de20e8b8b0408f0681956ca2c69f1320a3848ac50e6e7f39c6159675/babel-2.18.0-py3-none-any.whl"
+        "sha256": "6d49734aed1d595b2c065d012174df8c83964692f26fc461702281634dd7555b",
+        "url": "https://files.pythonhosted.org/packages/71/3b/ddf4b07be846bfa361683729b5948c9c61a87fbdf09e69540d8e586bb7c5/babel-2.19.0-py3-none-any.whl"
       },
-      "version": "2.18.0"
+      "version": "2.19.0"
     },
     {
       "license_files": [
         {
           "bytes": 1084,
-          "path": "backrefs-8.0.dist-info/licenses/LICENSE.md",
+          "path": "backrefs-8.3.3.dist-info/licenses/LICENSE.md",
           "sha256": "c1127b4363b735b7898a7127396ff7e4faa48e58d221c5d9dc616533f811a25c"
         }
       ],
-      "metadata_sha256": "583e67113009211b78f03c128b010c46802909bd6ea1f40683d7e0c642ff741d",
+      "metadata_sha256": "3bd1eaabb319e6a4f7ce6421f631cf86855ed841e54c3a8d9d642879024fa594",
       "name": "backrefs",
-      "official_metadata_sha256": "2d5a8a503c711891ead1d5c3c6b4e6a18612f818d2ae9f45ffc9b6c593257b35",
+      "official_metadata_sha256": "22740537d660d8f4116542238d41a6c2a748241eeb8c8c39f629118677c207ee",
       "source_artifact": {
-        "bytes": 400040,
-        "filename": "backrefs-8.0-py313-none-any.whl",
+        "bytes": 408564,
+        "filename": "backrefs-8.3.3-py313-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "601ce68ca12385dbda06ce264406b4c4210cf5b79fd0fd627592365c92f29a88",
-        "url": "https://files.pythonhosted.org/packages/8a/69/47a3dc20abc4fa5486655fde681bd55e63211b46c886d8c02223d6468431/backrefs-8.0-py313-none-any.whl"
+        "sha256": "acd8c9901e86da90dab889f6f0d7837335ffee79d9feada2c5d201c24f0320e6",
+        "url": "https://files.pythonhosted.org/packages/78/9c/eb9f965749b2b7bbfc4822b947e6669fb3226b0976b6cf09e2814e79a7e3/backrefs-8.3.3-py313-none-any.whl"
       },
-      "version": "8.0"
+      "version": "8.3.3"
     },
     {
       "license_files": [
@@ -191,41 +191,41 @@
       "license_files": [
         {
           "bytes": 558,
-          "path": "cachecontrol-0.14.4.dist-info/licenses/LICENSE.txt",
+          "path": "cachecontrol-0.15.0.dist-info/licenses/LICENSE.txt",
           "sha256": "86eeee87be2a43f3ff1f56496f451f69243926f025fedbb033666c304c4c161b"
         }
       ],
-      "metadata_sha256": "a3b797a601ffe3505ce4b0c635363ccf26a9959f2490e902f841a4b5996b5cc4",
+      "metadata_sha256": "fc7b422b96e3af8f1b75494ac2a91ae69c1ca131e9207b86822df291ddbfba94",
       "name": "cachecontrol",
-      "official_metadata_sha256": "03b391e940e2492a8b3e3736975ad77fea36e4df02e22786e8756d572d398a35",
+      "official_metadata_sha256": "c9ccd3dc26722b857fddd497dd1ab11ab2770c0fc34c8546f782e8f93c2198e9",
       "source_artifact": {
-        "bytes": 22247,
-        "filename": "cachecontrol-0.14.4-py3-none-any.whl",
+        "bytes": 22333,
+        "filename": "cachecontrol-0.15.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "b7ac014ff72ee199b5f8af1de29d60239954f223e948196fa3d84adaffc71d2b",
-        "url": "https://files.pythonhosted.org/packages/ef/79/c45f2d53efe6ada1110cf6f9fca095e4ff47a0454444aefdde6ac4789179/cachecontrol-0.14.4-py3-none-any.whl"
+        "sha256": "10b7ab4387355ad9361d5b89bc0f6758e48099017be173241c4e0f20d9e1dad2",
+        "url": "https://files.pythonhosted.org/packages/8d/4b/fb590767eef526df867d79f1ebfaf737ce85365a752fa1f4cc428497da7d/cachecontrol-0.15.0-py3-none-any.whl"
       },
-      "version": "0.14.4"
+      "version": "0.15.0"
     },
     {
       "license_files": [
         {
           "bytes": 989,
-          "path": "certifi-2026.10.19.dist-info/licenses/LICENSE",
+          "path": "certifi-2026.11.20.dist-info/licenses/LICENSE",
           "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
         }
       ],
-      "metadata_sha256": "a5c0be3a42daeef0edfaf58e6ea5b7550f3e4e8eb35420f72e902df9bcf00f5c",
+      "metadata_sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
       "name": "certifi",
-      "official_metadata_sha256": "a5c0be3a42daeef0edfaf58e6ea5b7550f3e4e8eb35420f72e902df9bcf00f5c",
+      "official_metadata_sha256": "6959a4fa5a31855d093cdd90f5724ea5403dbdcec1402b4b4f00a6825dfdd5f7",
       "source_artifact": {
-        "bytes": 136464,
-        "filename": "certifi-2026.10.19-py3-none-any.whl",
+        "bytes": 127913,
+        "filename": "certifi-2026.11.20-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b",
-        "url": "https://files.pythonhosted.org/packages/c4/51/29046e48f693c54e5b7412216d447a1d8362c9653148d98c02cdf65fa733/certifi-2026.10.19-py3-none-any.whl"
+        "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+        "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl"
       },
-      "version": "2026.10.19"
+      "version": "2026.11.20"
     },
     {
       "license_files": [
@@ -251,61 +251,61 @@
       "license_files": [
         {
           "bytes": 641,
-          "path": "chardet-7.6.0.dist-info/licenses/LICENSE",
+          "path": "chardet-7.7.0.dist-info/licenses/LICENSE",
           "sha256": "0d4cf67e7a26e9957b8948e7dfc0e380e61b427a94b061e618889aba89bb9616"
         }
       ],
-      "metadata_sha256": "2c8577bdf827dd08a9ab4f5279bce3b0a06dad9445bf9b567a85ba9ae429e9a9",
+      "metadata_sha256": "1989d603002276a861d8c4f996bbd83dcad728458cafe0c9252abae1c467891c",
       "name": "chardet",
-      "official_metadata_sha256": "181f53595c44ca7ba7e6921069dfa58bfe8344e32ff20fa7745ef94ab5b04a5a",
+      "official_metadata_sha256": "7140489dbdcc577de995fae6e520153f70dfa7c1e90fd6a32e50d7451b29f826",
       "source_artifact": {
-        "bytes": 1514185,
-        "filename": "chardet-7.6.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 1658830,
+        "filename": "chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "2b5d31f9b7f793e15e81cca877e7ccd72bffffa2a3443a9d47be9dfee84fad69",
-        "url": "https://files.pythonhosted.org/packages/bd/eb/93e8036681157f2217a18769927a035984526e6dbd5e91f28a375ca41c14/chardet-7.6.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "c519c10c315a675bcfd4b55c0e0de1859ca5a39881d8f69750500102c2fc5d2f",
+        "url": "https://files.pythonhosted.org/packages/ca/04/0b5fd38375ae182cec6446dd3121aaff5ae18fd12b98b10161a58b720db9/chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "7.6.0"
+      "version": "7.7.0"
     },
     {
       "license_files": [
         {
           "bytes": 1071,
-          "path": "charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+          "path": "charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
           "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
         }
       ],
-      "metadata_sha256": "89ce6362bb7be88558f4be99a98f5d1b4da93d19cd0323e5ee0bac05cf883dfb",
+      "metadata_sha256": "e2670ffc491022ebfae4daab957be0b54fdde29dabbdfea1e104c58d664f98e3",
       "name": "charset-normalizer",
-      "official_metadata_sha256": "9fda300857ae6a0486b4cd2d2fec7817ed2d45657249a6dfc0c2bbd1a44267b6",
+      "official_metadata_sha256": "d21167f429cd9fe4d65ee4cec6da2c12c46d827d6856d57e55957be0ee1a9fa8",
       "source_artifact": {
-        "bytes": 254660,
-        "filename": "charset_normalizer-3.5.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 256179,
+        "filename": "charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "7218e8f32b0956cfcd048fd42d9d5779809745ca1d86113ca56f66e7ae1549c4",
-        "url": "https://files.pythonhosted.org/packages/4b/85/41d27f234b82e47c167a5f6c0f62501dc0c640585ff4aba79e08a390336a/charset_normalizer-3.5.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "656b9744bac4493561d28b56d7d646afd7a8471254ef7004d849aa8368020037",
+        "url": "https://files.pythonhosted.org/packages/21/59/0a22abdaa8c34c1daa886001c3f238e9b09dbaeaa75febf7f8f203520774/charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
       },
-      "version": "3.5.2"
+      "version": "3.5.3"
     },
     {
       "license_files": [
         {
           "bytes": 1475,
-          "path": "click-8.5.0.dist-info/licenses/LICENSE.txt",
+          "path": "click-8.5.1.dist-info/licenses/LICENSE.txt",
           "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
         }
       ],
-      "metadata_sha256": "e87bce0bd194de70dfb8e708e0a6b0483009f25611804eaf87bfeb63e6c20501",
+      "metadata_sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc",
       "name": "click",
-      "official_metadata_sha256": "4e36adc9b46f837e10ce801b7a478f9146fefdfb287292b7668fc64b1474e41d",
+      "official_metadata_sha256": "d6ec5ff9b41fc09d046eb431973dae2eec594dba3a853d03f369c4e3b2fde9b6",
       "source_artifact": {
-        "bytes": 125251,
-        "filename": "click-8.5.0-py3-none-any.whl",
+        "bytes": 126163,
+        "filename": "click-8.5.1-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
-        "url": "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl"
+        "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+        "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl"
       },
-      "version": "8.5.0"
+      "version": "8.5.1"
     },
     {
       "license_files": [
@@ -356,51 +356,51 @@
       "license_files": [
         {
           "bytes": 11341,
-          "path": "cyclonedx_bom-7.5.0.dist-info/licenses/LICENSE",
+          "path": "cyclonedx_bom-9.0.2.dist-info/licenses/LICENSE",
           "sha256": "8d774b8e55770e19ccdbebe68a10c7505efaa6988257e87bfc58bf0c6675817b"
         },
         {
           "bytes": 143,
-          "path": "cyclonedx_bom-7.5.0.dist-info/licenses/NOTICE",
+          "path": "cyclonedx_bom-9.0.2.dist-info/licenses/NOTICE",
           "sha256": "22cfe3d5461b54aafdbcd4138f0f2d9dd16bbf70251901e22a0e5766f8c63599"
         }
       ],
-      "metadata_sha256": "54ad9c010940e946c70392463c63449f7b608ca6ca91523d387989f5130875a5",
+      "metadata_sha256": "d7b8e203f187d6abe6f3c8f965de391be76522b742a512ff6ce26ebf36045f85",
       "name": "cyclonedx-bom",
-      "official_metadata_sha256": "2e0f10d34ea712b5eca491f01fff0f364d843f088792833f3964f99694f9b946",
+      "official_metadata_sha256": "f972af9c8c9704aa71be802887c28a34c0ecc1edacc93e1e6dfc9db50b8050c8",
       "source_artifact": {
-        "bytes": 61392,
-        "filename": "cyclonedx_bom-7.5.0-py3-none-any.whl",
+        "bytes": 62388,
+        "filename": "cyclonedx_bom-9.0.2-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "a3020e225107214a66cb9c79ae83e3a71640a06d4ff3a0e2f9cb0d238f7061fd",
-        "url": "https://files.pythonhosted.org/packages/39/f6/4da2674038e1558b93872dc6a3d10172be60db05c5ca9a5e5de73b3edd7e/cyclonedx_bom-7.5.0-py3-none-any.whl"
+        "sha256": "80db0bba11a2dcfdabd7383e374ad3b0aab9d359bb107ff12dd0e8da85bd2398",
+        "url": "https://files.pythonhosted.org/packages/ed/e3/742e63a76ab4706305ad030118b008f35a9763d2f94d3679ba6fccf6104b/cyclonedx_bom-9.0.2-py3-none-any.whl"
       },
-      "version": "7.5.0"
+      "version": "9.0.2"
     },
     {
       "license_files": [
         {
           "bytes": 11357,
-          "path": "cyclonedx_python_lib-11.12.0.dist-info/licenses/LICENSE",
+          "path": "cyclonedx_python_lib-11.14.0.dist-info/licenses/LICENSE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         },
         {
           "bytes": 147,
-          "path": "cyclonedx_python_lib-11.12.0.dist-info/licenses/NOTICE",
+          "path": "cyclonedx_python_lib-11.14.0.dist-info/licenses/NOTICE",
           "sha256": "1c3bd67b96888a4ca25f3a94683d929b3f66d7e4cdfe6c04d24f16501a9375c3"
         }
       ],
-      "metadata_sha256": "c7ce95aa4f8d1a8b762354ef93d6e3ec72cfd01ecf1db7ebb7997fd0b6568251",
+      "metadata_sha256": "376fd7bd6151eae0d262cbd0d7017a131e367c6a9297876010f82ed2e4bc8795",
       "name": "cyclonedx-python-lib",
-      "official_metadata_sha256": "83da238d990ceb1570d5c55298f569102c6627f306302855641c1202f96f7f0c",
+      "official_metadata_sha256": "1b481daa32a3ab57089f76ad9644e37fe8b1e11072de28bd7813d1472a4fe107",
       "source_artifact": {
-        "bytes": 529453,
-        "filename": "cyclonedx_python_lib-11.12.0-py3-none-any.whl",
+        "bytes": 539958,
+        "filename": "cyclonedx_python_lib-11.14.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "0e807521a921a5c3cb8ce1153f8a61d29eedfe76a46aac2796b7c6b573391a54",
-        "url": "https://files.pythonhosted.org/packages/cf/f0/b2cb999244f2f4194df63ecff6939228178fa63a33be809c412684ca8db7/cyclonedx_python_lib-11.12.0-py3-none-any.whl"
+        "sha256": "c0ead422aba6888b749fa167e05fb08914d08eca54e68790099efd68637263f6",
+        "url": "https://files.pythonhosted.org/packages/08/91/125e78ce5fc4727a42c66d13d5acfb43a0863a88b6db3d9c2759284f6fcd/cyclonedx_python_lib-11.14.0-py3-none-any.whl"
       },
-      "version": "11.12.0"
+      "version": "11.14.0"
     },
     {
       "license_files": [
@@ -426,21 +426,21 @@
       "license_files": [
         {
           "bytes": 14531,
-          "path": "distlib-0.4.3.dist-info/licenses/LICENSE.txt",
+          "path": "distlib-0.4.5.dist-info/licenses/LICENSE.txt",
           "sha256": "808e10c8a6ab8deb149ff9b3fb19f447a808094606d712a9ca57fead3552599d"
         }
       ],
-      "metadata_sha256": "6c988f8c23faa0ef8734f6863b32976d65f5851333161e8a8df3d80fc57e080d",
+      "metadata_sha256": "ccd3b5bc020e62c686772dda62d9ee07de1cbbf6b52a4a00ca921efc3a05d792",
       "name": "distlib",
-      "official_metadata_sha256": "a7005f8a304a08962b8faef28e9745f9f5b2a2e0360a6110992687eeb9bfb91c",
+      "official_metadata_sha256": "4c9eff5ec0a43a273d7e914d40a6074fcea5ac7b7bfd30b157fee10b2de75361",
       "source_artifact": {
-        "bytes": 470628,
-        "filename": "distlib-0.4.3-py2.py3-none-any.whl",
+        "bytes": 474094,
+        "filename": "distlib-0.4.5-py2.py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "4b0ce306c966eb73bc3a7b6abad017c556dadd92c44701562cd528ac7fde4d5b",
-        "url": "https://files.pythonhosted.org/packages/02/08/9c41fb51ab5b43eb21674aff13df270e8ba6c4b29c8624e328dc7a9482af/distlib-0.4.3-py2.py3-none-any.whl"
+        "sha256": "5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61",
+        "url": "https://files.pythonhosted.org/packages/1d/d5/c1a09b870fda9602ec8fd697dbf9db64c326221326739df18e40dc3c8e25/distlib-0.4.5-py2.py3-none-any.whl"
       },
-      "version": "0.4.3"
+      "version": "0.4.5"
     },
     {
       "license_files": [
@@ -466,21 +466,21 @@
       "license_files": [
         {
           "bytes": 1088,
-          "path": "filelock-4.3.0.dist-info/licenses/LICENSE",
+          "path": "filelock-4.7.0.dist-info/licenses/LICENSE",
           "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
         }
       ],
-      "metadata_sha256": "2c065c60af9331d77ce8ba03ec443eea00a2b6d93cf69fc92f17fbf587cdbf9f",
+      "metadata_sha256": "a8416d1474eaa52640d6972ffddee54f4963c03ab5f1593894b426b4f3165985",
       "name": "filelock",
-      "official_metadata_sha256": "2572c0ee303ce6993c9a67c6172192c8ad53a18322d2d2870edbcc42fa4d2964",
+      "official_metadata_sha256": "c114b530e504c3f1cfb9001e4d2ea2bb56ce1f2cbb86c1354de3a2a958ad8e56",
       "source_artifact": {
-        "bytes": 244553,
-        "filename": "filelock-4.3.0-py3-none-any.whl",
+        "bytes": 250968,
+        "filename": "filelock-4.7.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979",
-        "url": "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl"
+        "sha256": "4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b",
+        "url": "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl"
       },
-      "version": "4.3.0"
+      "version": "4.7.0"
     },
     {
       "license_files": [
@@ -525,22 +525,22 @@
     {
       "license_files": [
         {
-          "bytes": 754,
-          "path": "griffelib-2.3.0.dist-info/licenses/LICENSE",
-          "sha256": "2466f8a5d3c433c4d38e386bfae3423bba1792256bc06e4fcf425a99c8cd17fb"
+          "bytes": 771,
+          "path": "griffelib-2.5.0.dist-info/licenses/LICENSE",
+          "sha256": "d746d07b994c49910d0212f098ec5981658f95cadb82d725ad52d72afb99ad88"
         }
       ],
-      "metadata_sha256": "66d575ce43e8872523e16f662dbf8c626cfb213485cbe1d7cfeb53f8ccffa7f4",
+      "metadata_sha256": "a785a53b56834ad6fabacd00fea8df6a9ee48cf2edcc3188c7b0426656603449",
       "name": "griffelib",
-      "official_metadata_sha256": "df6895dcfd5490a1ebe8d889271ae82176fcaec4825ff914089681770a19e6e0",
+      "official_metadata_sha256": "a3f7701c236e2a02566fecc9509e4fdf9e15a57431f1e08c9f8c1ec1b0597934",
       "source_artifact": {
-        "bytes": 169423,
-        "filename": "griffelib-2.3.0-py3-none-any.whl",
+        "bytes": 174682,
+        "filename": "griffelib-2.5.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "1b8f9cd525681c26b1d6d574faa1371651e8459ca51d209684f50b8096ae06e0",
-        "url": "https://files.pythonhosted.org/packages/41/63/e876e789525063c840ccfa8857febdabd6523bcef9ce7eb979b9305ea895/griffelib-2.3.0-py3-none-any.whl"
+        "sha256": "585fde796d3766998962a7cf9b7f8c4764087b54d53d40a1100611456552c1c8",
+        "url": "https://files.pythonhosted.org/packages/ca/32/3d23054a0c8d96fec75a3dfb5a9c3483ba227d9a3fc757b84afc2b6cc443/griffelib-2.5.0-py3-none-any.whl"
       },
-      "version": "2.3.0"
+      "version": "2.5.0"
     },
     {
       "license_files": [
@@ -566,41 +566,41 @@
       "license_files": [
         {
           "bytes": 1541,
-          "path": "idna-3.20.dist-info/licenses/LICENSE.md",
+          "path": "idna-3.22.dist-info/licenses/LICENSE.md",
           "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
         }
       ],
-      "metadata_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+      "metadata_sha256": "cd6f4b1f0b35d68da5da0e00fafbc5880c3624709bc4cf77759b34e3608e0416",
       "name": "idna",
-      "official_metadata_sha256": "e7cbd26e23ce60f6cb3a151d2adf3b1b087bb8f10ac2d9d6db70fdccbf3bb041",
+      "official_metadata_sha256": "5531931c1b9ebfab9d48de08f225f47eb5a6140aebb6d5858536b352a9e4c0cf",
       "source_artifact": {
-        "bytes": 69583,
-        "filename": "idna-3.20-py3-none-any.whl",
+        "bytes": 70668,
+        "filename": "idna-3.22-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
-        "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl"
+        "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+        "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl"
       },
-      "version": "3.20"
+      "version": "3.22"
     },
     {
       "license_files": [
         {
           "bytes": 1098,
-          "path": "iniconfig-2.3.0.dist-info/licenses/LICENSE",
+          "path": "iniconfig-2.3.1.dist-info/licenses/LICENSE",
           "sha256": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
         }
       ],
-      "metadata_sha256": "40d773f84e4e112f495bbf4f1be9cbd2d456c0aeb6ef5311f75d1bf322f2165b",
+      "metadata_sha256": "47c2c35d936f5c649d8074c6464719a42966a67b5cebad01e3e5784cf090cfb6",
       "name": "iniconfig",
-      "official_metadata_sha256": "38c06d73779f13d8e4b48d48b3c524ff23e59d7be4bdb44cb6d90b3c5eb20182",
+      "official_metadata_sha256": "ab4d5df71d2a4f01a0eb418d7809bb22dca3293991a369309f068c07c1471557",
       "source_artifact": {
-        "bytes": 7484,
-        "filename": "iniconfig-2.3.0-py3-none-any.whl",
+        "bytes": 7552,
+        "filename": "iniconfig-2.3.1-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12",
-        "url": "https://files.pythonhosted.org/packages/cb/b1/3846dd7f199d53cb17f49cba7e651e9ce294d8497c8c150530ed11865bb8/iniconfig-2.3.0-py3-none-any.whl"
+        "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+        "url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl"
       },
-      "version": "2.3.0"
+      "version": "2.3.1"
     },
     {
       "license_files": [
@@ -646,26 +646,26 @@
       "license_files": [
         {
           "bytes": 113,
-          "path": "jsonpointer-3.1.1.dist-info/licenses/AUTHORS",
+          "path": "jsonpointer-3.12.dist-info/licenses/AUTHORS",
           "sha256": "4d58319d0f59c87bef5b07b3fe4db0f19c2d7d5545b034c6bf7b57c89bbef57f"
         },
         {
           "bytes": 1413,
-          "path": "jsonpointer-3.1.1.dist-info/licenses/LICENSE.txt",
+          "path": "jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
           "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5"
         }
       ],
-      "metadata_sha256": "b461427459b7a1d595585ba05a9d0466b134b849204f4ddfbc1b1ed20775ba5d",
+      "metadata_sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb",
       "name": "jsonpointer",
-      "official_metadata_sha256": "230769c7dbfd5639db5709f1b3a40ee54dc56d67e7b0213b277b718b452581ed",
+      "official_metadata_sha256": "48f03b8cb6aacec2fba07c5c0a94a162a6975e0b0a0840c86fed3852463f2ed2",
       "source_artifact": {
-        "bytes": 7659,
-        "filename": "jsonpointer-3.1.1-py3-none-any.whl",
+        "bytes": 10562,
+        "filename": "jsonpointer-3.12-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "8ff8b95779d071ba472cf5bc913028df06031797532f08a7d5b602d8b2a488ca",
-        "url": "https://files.pythonhosted.org/packages/9e/6a/a83720e953b1682d2d109d3c2dbb0bc9bf28cc1cbc205be4ef4be5da709d/jsonpointer-3.1.1-py3-none-any.whl"
+        "sha256": "89f391335ee2719ae72149e1bf30a4d4c7c5d92f15a3f53faa8d20cc7c6c7f19",
+        "url": "https://files.pythonhosted.org/packages/72/07/3c953fceee478798f6bdf7b39e0da0793f437e8b5f9e9e1360fba32fb25c/jsonpointer-3.12-py3-none-any.whl"
       },
-      "version": "3.1.1"
+      "version": "3.12"
     },
     {
       "license_files": [
@@ -731,21 +731,21 @@
       "license_files": [
         {
           "bytes": 12789,
-          "path": "librt-0.16.0.dist-info/licenses/LICENSE",
+          "path": "librt-0.17.0.dist-info/licenses/LICENSE",
           "sha256": "88f9e379c684580053c58e75e296ca2eb243b6edcc6e5357f247310e96eeef8a"
         }
       ],
-      "metadata_sha256": "d8d86b1900c9bd2deee1d47b226769832d9854dba7911e07637873a142e88c1a",
+      "metadata_sha256": "b4b1746db150f34ffdc85a88b43e6dc64e5cc77189e4c8cbffbeecb73a36ad77",
       "name": "librt",
-      "official_metadata_sha256": "15903fc6fea8431c709b032d2dc99d27da1ab61f2f06998a6bb73b07d9e71ef0",
+      "official_metadata_sha256": "0bd1a3cdd5ecc99bfcd4d3fcd92956439e358377ed6a19a077625bc1fc5260cd",
       "source_artifact": {
-        "bytes": 531689,
-        "filename": "librt-0.16.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 622828,
+        "filename": "librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "17bac7f7a16b328fff77e440287693eb017abde913595b5827ebccbc21ecd8a6",
-        "url": "https://files.pythonhosted.org/packages/a9/59/16c409c56f708eda2db9a0553662845d45e3871c77d70a240dae3f3bdc56/librt-0.16.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "e3dad4792d84979f5f1aaa46d22cd062b15f4551bcadc7d2b695d42aac971bf5",
+        "url": "https://files.pythonhosted.org/packages/a1/9a/0c3ab8deb865fae9b18a25f951fffa28d1c5af3458f6f8134d9cad24780c/librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "0.16.0"
+      "version": "0.17.0"
     },
     {
       "license_files": [
@@ -811,26 +811,26 @@
       "license_files": [
         {
           "bytes": 1507,
-          "path": "lxml-6.1.3.dist-info/licenses/LICENSE.txt",
+          "path": "lxml-6.2.1.dist-info/licenses/LICENSE.txt",
           "sha256": "8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855"
         },
         {
           "bytes": 6221,
-          "path": "lxml-6.1.3.dist-info/licenses/LICENSES.txt",
+          "path": "lxml-6.2.1.dist-info/licenses/LICENSES.txt",
           "sha256": "388fa99f3bde4447cd5a4cbb114037be026854db6cfe89e112691c1d8abdcf3c"
         }
       ],
-      "metadata_sha256": "aad89f8107bc74045b86c9b7f7c0984196102520dd7faed5e4e45693b7c315ef",
+      "metadata_sha256": "cf59e7d4301d89da45b7344d1cb19e01b2d58c1b36165a9ce6a9bad0212a6e0b",
       "name": "lxml",
-      "official_metadata_sha256": "1f03dafdc0bd6c308a1e69aff7caef27f6d7c586eadd34e02229703a8541fe61",
+      "official_metadata_sha256": "c3bc3e6c46e7158a537f690e2048f87ccfa2d77e09c468b0907bad982d18ebb2",
       "source_artifact": {
-        "bytes": 5232385,
-        "filename": "lxml-6.1.3-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 5261248,
+        "filename": "lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "d85dfab42dd672f87a7f76e9de7172962aee69fa12044f0d6e1a23cbd53fb80e",
-        "url": "https://files.pythonhosted.org/packages/ac/7d/8bf1fd8bae8247743968bb76d027a1ac5bd2c4b44495fba6a71b30d10706/lxml-6.1.3-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "81307344fdc473cb0755f9162dde016dee27eb33de29066b87c35a2c4b6cc169",
+        "url": "https://files.pythonhosted.org/packages/88/41/0d91bfe45f8a2c6895a2e9e62d9f90b33191d43d1a68b2bdae310e662d58/lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "6.1.3"
+      "version": "6.2.1"
     },
     {
       "license_files": [
@@ -856,46 +856,46 @@
       "license_files": [
         {
           "bytes": 1078,
-          "path": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE",
+          "path": "markdown_it_py-4.4.0.dist-info/licenses/LICENSE",
           "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
         },
         {
           "bytes": 1073,
-          "path": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE.markdown-it",
+          "path": "markdown_it_py-4.4.0.dist-info/licenses/LICENSE.markdown-it",
           "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
         }
       ],
-      "metadata_sha256": "72c36ff516755443b1ecb61e17b2567a990230b49a504b0eb0c42d5f82448a9c",
+      "metadata_sha256": "6d6998affd79e1e66d2f9c625bdaecd16dd1092ac3d415420bafc7a2ce981761",
       "name": "markdown-it-py",
-      "official_metadata_sha256": "62affba459c80b1279b5759735f7da3e9c7d24966086ff81ec0303c94512b966",
+      "official_metadata_sha256": "3320a7c811e8789b51204233dfbf3446166fa2a22227c1f9b1847bc6dd37a630",
       "source_artifact": {
-        "bytes": 91687,
-        "filename": "markdown_it_py-4.2.0-py3-none-any.whl",
+        "bytes": 100181,
+        "filename": "markdown_it_py-4.4.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
-        "url": "https://files.pythonhosted.org/packages/b3/81/4da04ced5a082363ecfa159c010d200ecbd959ae410c10c0264a38cac0f5/markdown_it_py-4.2.0-py3-none-any.whl"
+        "sha256": "54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad",
+        "url": "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl"
       },
-      "version": "4.2.0"
+      "version": "4.4.0"
     },
     {
       "license_files": [
         {
           "bytes": 1475,
-          "path": "markupsafe-3.0.3.dist-info/licenses/LICENSE.txt",
+          "path": "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt",
           "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
         }
       ],
-      "metadata_sha256": "12b4cc61a7fa288cf7667ee3f213786d9619db57fb33ff6f934afbcb5c12ec81",
+      "metadata_sha256": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4",
       "name": "markupsafe",
-      "official_metadata_sha256": "20faf559f1a150d84e7b0e7567b933fb3d383e6ba82179a1caa32a44cdc96085",
+      "official_metadata_sha256": "85cd5bce3f85e67ab0b921be9c9ba144a7cc01a2d02b85ad65b1f8dabeac4c57",
       "source_artifact": {
-        "bytes": 22980,
-        "filename": "markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 23017,
+        "filename": "markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "ccfcd093f13f0f0b7fdd0f198b90053bf7b2f02a3927a30e63f3ccc9df56b676",
-        "url": "https://files.pythonhosted.org/packages/a9/21/9b05698b46f218fc0e118e1f8168395c65c8a2c750ae2bab54fc4bd4e0e8/markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "434139499bb20b502ed3baa1f169e618f924a97e7a777fea1a49446d80106cf6",
+        "url": "https://files.pythonhosted.org/packages/63/e0/cec6865dfe88cb48fedd4b20aed6af5158e41092adcbf3e028bcc6ec2108/markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "3.0.3"
+      "version": "3.0.4"
     },
     {
       "license_files": [
@@ -961,21 +961,21 @@
       "license_files": [
         {
           "bytes": 786,
-          "path": "mkdocs_autorefs-1.4.4.dist-info/licenses/LICENSE",
+          "path": "mkdocs_autorefs-1.4.5.dist-info/licenses/LICENSE",
           "sha256": "c6609596cecfce7e61dd97b48aa324a087386096fe1ab8edaea359d5e2f05218"
         }
       ],
-      "metadata_sha256": "317c48e7ed51aa7278dabb17b56fdee343655b4ff010708cd5f338474cb18880",
+      "metadata_sha256": "991d54fb0959fbbc24c35f3b8db7e6ff44d1ae9307d54cef99fabf65e1799661",
       "name": "mkdocs-autorefs",
-      "official_metadata_sha256": "ecc553824bd8b86d9efe24c1a799e84af13564d7aeb1920eaf469a0aa92ea8fa",
+      "official_metadata_sha256": "7e9bebabf6762a1adca8e47a82662c852901360b3c5e617bbef430f08d592ce1",
       "source_artifact": {
-        "bytes": 25530,
-        "filename": "mkdocs_autorefs-1.4.4-py3-none-any.whl",
+        "bytes": 29633,
+        "filename": "mkdocs_autorefs-1.4.5-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "834ef5408d827071ad1bc69e0f39704fa34c7fc05bc8e1c72b227dfdc5c76089",
-        "url": "https://files.pythonhosted.org/packages/28/de/a3e710469772c6a89595fc52816da05c1e164b4c866a89e3cb82fb1b67c5/mkdocs_autorefs-1.4.4-py3-none-any.whl"
+        "sha256": "68ee484e0800f3ba50cda1bc4a94293adbdfcc010243c322b3f5d66e15d06770",
+        "url": "https://files.pythonhosted.org/packages/1e/cf/3dfc07ec910553bfb1e5c9009c1854bd9d2efa7f3dda03f007a77db0e63a/mkdocs_autorefs-1.4.5-py3-none-any.whl"
       },
-      "version": "1.4.4"
+      "version": "1.4.5"
     },
     {
       "license_files": [
@@ -1021,21 +1021,21 @@
         },
         {
           "bytes": 1093,
-          "path": "mkdocs_material-9.7.7.dist-info/licenses/LICENSE",
+          "path": "mkdocs_material-9.8.3.dist-info/licenses/LICENSE",
           "sha256": "e1150f26b4c0f872627b39fda49ae3bd850304f2f7f3171ae0531c1f8f4dd078"
         }
       ],
-      "metadata_sha256": "fdb58fa85c44b6877b24b546d7b20021b1a4249351edf0010f935f8d15a9f9c1",
+      "metadata_sha256": "8aaa789f87ee54e27b6787066a5d708333ab7af3824dec59497f2e4c02aa7bc4",
       "name": "mkdocs-material",
-      "official_metadata_sha256": "273e99b3519bdcfcd8f3736f97780a6dbd47a2a1ef6751666fd298dc169c5303",
+      "official_metadata_sha256": "c340ffef9a77bbc063090d649fe8bce3576303c7a66eafb1b899422e8fff0822",
       "source_artifact": {
-        "bytes": 9305438,
-        "filename": "mkdocs_material-9.7.7-py3-none-any.whl",
+        "bytes": 9303270,
+        "filename": "mkdocs_material-9.8.3-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "8ea9bb1737a5b524a5f9dcf2e1b4ebda8274ae3008aa7845720a97083bef708f",
-        "url": "https://files.pythonhosted.org/packages/ad/21/17c1bc9e6f47c972ad66fb2ac2568f99f90f1207eeb6fc3b34d094dba7b5/mkdocs_material-9.7.7-py3-none-any.whl"
+        "sha256": "cdee04fcd09364ce490137182a54dadb8e8b63785bc5c023943e5ec0101661d8",
+        "url": "https://files.pythonhosted.org/packages/74/15/75d2dcba826cc45b03b1882dab433738d2bd19978240c137b927c3e700f0/mkdocs_material-9.8.3-py3-none-any.whl"
       },
-      "version": "9.7.7"
+      "version": "9.8.3"
     },
     {
       "license_files": [
@@ -1061,72 +1061,72 @@
       "license_files": [
         {
           "bytes": 771,
-          "path": "mkdocstrings-1.0.6.dist-info/licenses/LICENSE",
+          "path": "mkdocstrings-1.0.8.dist-info/licenses/LICENSE",
           "sha256": "2f1e920071892d7e97b619f209b156df01afb9df46866a143606d0eeff645dda"
         }
       ],
-      "metadata_sha256": "15cd72fefb3a408352655a33505e81fa267a2c6109625b2aba27586a4a667b31",
+      "metadata_sha256": "506487cb6bf5884b4b7315ddf92273258b41b0c186016d59e2a8648167018024",
       "name": "mkdocstrings",
-      "official_metadata_sha256": "c117a29afd5f6f0eceaa40a0ad1907d74a988d766c195a9d2cbd561cc98f8531",
+      "official_metadata_sha256": "8e745d75342ac2645781b9216338b43e50d61ab2618534f5fea3ed13234daafa",
       "source_artifact": {
-        "bytes": 35787,
-        "filename": "mkdocstrings-1.0.6-py3-none-any.whl",
+        "bytes": 42209,
+        "filename": "mkdocstrings-1.0.8-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "2703708697487d1b6d6d7b412e176fa436edf120c1bf81dc9e126b12d00893c7",
-        "url": "https://files.pythonhosted.org/packages/5d/5b/4c1902e8bdd5c4db63284e9d101dece4038d4025d6d88850ffe0a1578980/mkdocstrings-1.0.6-py3-none-any.whl"
+        "sha256": "4b03ed2b863009f1153f0d04aacb22a85b92afc28a0636d85717c92eecca638c",
+        "url": "https://files.pythonhosted.org/packages/19/5e/4df7a2290e97c60a3ba410084966e5ab84aa89d15c8c98c195acbaefa8f4/mkdocstrings-1.0.8-py3-none-any.whl"
       },
-      "version": "1.0.6"
+      "version": "1.0.8"
     },
     {
       "license_files": [
         {
           "bytes": 754,
-          "path": "mkdocstrings_python-2.0.9.dist-info/licenses/LICENSE",
+          "path": "mkdocstrings_python-2.0.12.dist-info/licenses/LICENSE",
           "sha256": "2466f8a5d3c433c4d38e386bfae3423bba1792256bc06e4fcf425a99c8cd17fb"
         }
       ],
-      "metadata_sha256": "21b0c3ace932be1afc7e337273b1356e8e7efebb942192518132c6fe465a238b",
+      "metadata_sha256": "89951add7a3b72c3daee4fee8deb316875a8ecbb1a25e50f1c91c090a50ccdb5",
       "name": "mkdocstrings-python",
-      "official_metadata_sha256": "f3194eecccf49752402f78ae54e7910587a76f8792fe712c68239eccfbc1fe5c",
+      "official_metadata_sha256": "f19991821989d595c99c070b68b1194063355ba95268e19587b8f0a995d5eeb8",
       "source_artifact": {
-        "bytes": 105698,
-        "filename": "mkdocstrings_python-2.0.9-py3-none-any.whl",
+        "bytes": 105766,
+        "filename": "mkdocstrings_python-2.0.12-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "c0233eff3f84d78110df50541918e7ec2bcff8e1614faddea34290a90321a416",
-        "url": "https://files.pythonhosted.org/packages/62/0f/f7f926cfa06317bbdbd3cf0ff82f9e3a91767352eb01519c81499fddf575/mkdocstrings_python-2.0.9-py3-none-any.whl"
+        "sha256": "e9d2a8dde9adb48351a76f026a5e3cccfacd83b300a255b1e683f7876be70fb7",
+        "url": "https://files.pythonhosted.org/packages/98/80/3b3e4d8ec14fa88623d95fd310d7fe353c78df74e3a00af98d025cf85105/mkdocstrings_python-2.0.12-py3-none-any.whl"
       },
-      "version": "2.0.9"
+      "version": "2.0.12"
     },
     {
       "license_files": [
         {
           "bytes": 614,
-          "path": "msgpack-1.2.3.dist-info/licenses/COPYING",
+          "path": "msgpack-1.2.4.dist-info/licenses/COPYING",
           "sha256": "492dedba85da5872f78e6091bcd1fea474d660d35acb4dee964b8aab3f007427"
         }
       ],
-      "metadata_sha256": "f47c09192e9f4f81b8b4a63979473a13f7a63c67dcdc41be2e0f97353a9dc5b4",
+      "metadata_sha256": "40c51f2c740b8ff4707b6745cb872cf1bb9a577032ffe30969761038a4e5e563",
       "name": "msgpack",
-      "official_metadata_sha256": "f6fcd288871cb294a9dbe4484539c45771a6fd5ebe0e5c15ff05b7f233531dd2",
+      "official_metadata_sha256": "6fb5984e62a21072b8f9a5a5bd2b9d6add981390b5dbed608d840d613f46e348",
       "source_artifact": {
-        "bytes": 466866,
-        "filename": "msgpack-1.2.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 469262,
+        "filename": "msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "07c9733089d1b176c3dd2f7fa268452f9d5d784d076473499d754a58e8d1fbbb",
-        "url": "https://files.pythonhosted.org/packages/b0/30/c394d37898db9212d1693456cdf363c7e1a097d0b63e10664007f3df3ec1/msgpack-1.2.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "7fabd415c41e62006c6641fcdf5b3e866f581c4e11c58328c0d0f69584b9577d",
+        "url": "https://files.pythonhosted.org/packages/c9/94/562e0733593a780c70b0b18994f30c205149f7f9f4efbe3e9b00b88612c5/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "1.2.3"
+      "version": "1.2.4"
     },
     {
       "license_files": [
         {
           "bytes": 12842,
-          "path": "mypy-2.4.1.dist-info/licenses/LICENSE",
+          "path": "mypy-2.5.0.dist-info/licenses/LICENSE",
           "sha256": "fdf1cd17f50e1305ed8cfd37467312d27a984648dba622cef70573b5512e4e1b"
         },
         {
           "bytes": 12657,
-          "path": "mypy-2.4.1.dist-info/licenses/mypy/typeshed/LICENSE",
+          "path": "mypy-2.5.0.dist-info/licenses/mypy/typeshed/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         },
         {
@@ -1135,62 +1135,62 @@
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
-      "metadata_sha256": "31b8ffc60b1280a909871b810697a3dd069f1dac7d93e0faf87948aec167e6cf",
+      "metadata_sha256": "24652afe3528ff81018a8d9abff67d83487a7a39a69e0c62e88ff90b97835903",
       "name": "mypy",
-      "official_metadata_sha256": "7a117664785380511fe56aa00829f566616544933e5ab9ea34b4d4a7ffd5da41",
+      "official_metadata_sha256": "6079997a57df30b8da7102f1642432952cd30cd2ae235988410935f94f8dce57",
       "source_artifact": {
-        "bytes": 15467623,
-        "filename": "mypy-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 15294564,
+        "filename": "mypy-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "1fb70621535c22fd4b1a0450d37ed1d6c5eb39656a1cebfb189084c12de54ba7",
-        "url": "https://files.pythonhosted.org/packages/a2/45/089b4724b85f0f408941be5298f817ee89181c1ce031a73d60ebb150c2c7/mypy-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "d1868a7161f8b540c44da558cc26bb144b58e28a40ecbe10fa35b6406fdc7caf",
+        "url": "https://files.pythonhosted.org/packages/2a/7a/f093a88004215ef46bdea76d59434822e91e3fa7babc7fd725db16f64667/mypy-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "2.4.1"
+      "version": "2.5.0"
     },
     {
       "license_files": [
         {
           "bytes": 1204,
-          "path": "mypy_extensions-1.1.0.dist-info/licenses/LICENSE",
+          "path": "mypy_extensions-1.2.0.dist-info/licenses/LICENSE",
           "sha256": "a50450da1d53cd777b80ced77c58ff96abe0ccd879706bd142c3ec20e245f0b4"
         }
       ],
-      "metadata_sha256": "2c4a44936d885f30433181ca40bbf62457351f1f6b0871b11f8789564f87477f",
+      "metadata_sha256": "491d57350e1e7ee6b8afea5e3f7df616b9e8ed224331fb002f7ce377b80e5e10",
       "name": "mypy-extensions",
-      "official_metadata_sha256": "1c470d3b03e21974b5ea09a572478f10864174511c3a46864b759409451d3ba8",
+      "official_metadata_sha256": "3707b05b06d0b9379d3adf6aea8fa169bdf64a445a3188daaa53c279f0b65451",
       "source_artifact": {
-        "bytes": 4963,
-        "filename": "mypy_extensions-1.1.0-py3-none-any.whl",
+        "bytes": 5114,
+        "filename": "mypy_extensions-1.2.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "1be4cccdb0f2482337c4743e60421de3a356cd97508abadd57d47403e94f5505",
-        "url": "https://files.pythonhosted.org/packages/79/7b/2c79738432f5c924bef5071f933bcc9efd0473bac3b4aa584a6f7c1c8df8/mypy_extensions-1.1.0-py3-none-any.whl"
+        "sha256": "993e7a20aa5671eb41a7132cf555af30062da99729601601b9a8382b11cae768",
+        "url": "https://files.pythonhosted.org/packages/b5/99/7b1adac7e97ce7bbda34792dc6e9b2f5cc5cffd1875883f78a818b2a2687/mypy_extensions-1.2.0-py3-none-any.whl"
       },
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "license_files": [
         {
-          "bytes": 1861,
-          "path": "nodeenv-1.11.0.dist-info/licenses/AUTHORS",
-          "sha256": "54508e549c358a34887637eb8e09a868cb92e3faacc11afc242055b96f473fe0"
+          "bytes": 1909,
+          "path": "nodeenv-1.12.0.dist-info/licenses/AUTHORS",
+          "sha256": "6223a48381418ce047246fc6714397a6882de47b2629d28527bb9e7cb995523c"
         },
         {
           "bytes": 1532,
-          "path": "nodeenv-1.11.0.dist-info/licenses/LICENSE",
+          "path": "nodeenv-1.12.0.dist-info/licenses/LICENSE",
           "sha256": "606faf42d48b54d539dae99db6fecd48544535587e27275b319a3f36113cb6fa"
         }
       ],
-      "metadata_sha256": "3cf9d0f2b02e832d65709376d339ee45896e512f9cdbd2b8845c0bb73b3e3b2b",
+      "metadata_sha256": "8c557233f43f3436608873590bdc20a2692a5a0f70d5d4382cb480673836fac7",
       "name": "nodeenv",
-      "official_metadata_sha256": "7f39fb510eb3383b7ab59841db6b602754b5e2cdf30c81402ced4a820ba97529",
+      "official_metadata_sha256": "8d869b95ada17e9634f7841a39237c6f83faf9968bba2efaa8f1d62efb943c2b",
       "source_artifact": {
-        "bytes": 34277,
-        "filename": "nodeenv-1.11.0-py2.py3-none-any.whl",
+        "bytes": 39442,
+        "filename": "nodeenv-1.12.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "edaa16e6c14d7cf395d75d4bbd5a26390f4dc06501a33b4e76282b02cc688a25",
-        "url": "https://files.pythonhosted.org/packages/54/c8/12811c9b48fde162bb72b6f2e78fada9a247a09d7bb5be2050a5d099c77b/nodeenv-1.11.0-py2.py3-none-any.whl"
+        "sha256": "80644d65c10cc2be12e3e4b54b3367ff288c7ad24ae75c2dcc65454fc7449d4d",
+        "url": "https://files.pythonhosted.org/packages/2d/6a/8a9ac7d5e2f7cf53c459bfef90ebc17a2f8cd54b665af96799d4c534840e/nodeenv-1.12.0-py3-none-any.whl"
       },
-      "version": "1.11.0"
+      "version": "1.12.0"
     },
     {
       "license_files": [],
@@ -1210,31 +1210,31 @@
       "license_files": [
         {
           "bytes": 197,
-          "path": "packaging-26.3.dist-info/licenses/LICENSE",
+          "path": "packaging-26.4.dist-info/licenses/LICENSE",
           "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
         },
         {
           "bytes": 10174,
-          "path": "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+          "path": "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
           "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
         },
         {
           "bytes": 1344,
-          "path": "packaging-26.3.dist-info/licenses/LICENSE.BSD",
+          "path": "packaging-26.4.dist-info/licenses/LICENSE.BSD",
           "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
         }
       ],
-      "metadata_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+      "metadata_sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62",
       "name": "packaging",
-      "official_metadata_sha256": "4f190d2f0b312b3086058cee64ab4333bf3ce67fb78b4c2bdb43899049b29f4d",
+      "official_metadata_sha256": "43555127cd40135ada16366b068cce77e01f3837e4c26113ca553b3847fad4a1",
       "source_artifact": {
-        "bytes": 129956,
-        "filename": "packaging-26.3-py3-none-any.whl",
+        "bytes": 140049,
+        "filename": "packaging-26.4-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
-        "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl"
+        "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+        "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl"
       },
-      "version": "26.3"
+      "version": "26.4"
     },
     {
       "license_files": [
@@ -1279,113 +1279,113 @@
     {
       "license_files": [
         {
-          "bytes": 12139,
-          "path": "pip-26.2.1.dist-info/licenses/AUTHORS.txt",
-          "sha256": "4eb1fb1705e2def898e81bcba19c3aac80620d27ba3569d6a6df7b4629d1b5c2"
+          "bytes": 12239,
+          "path": "pip-26.3.1.dist-info/licenses/AUTHORS.txt",
+          "sha256": "f8998e1ed3151771c2fbc899ccf0e18b0817d425dff4983eb0fede4e48db47e4"
         },
         {
           "bytes": 1093,
-          "path": "pip-26.2.1.dist-info/licenses/LICENSE.txt",
+          "path": "pip-26.3.1.dist-info/licenses/LICENSE.txt",
           "sha256": "634300a669d49aeae65b12c6c48c924c51a4cdf3d1ff086dc3456dc8bcaa2104"
         },
         {
           "bytes": 558,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
           "sha256": "86eeee87be2a43f3ff1f56496f451f69243926f025fedbb033666c304c4c161b"
         },
         {
           "bytes": 989,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
           "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
         },
         {
           "bytes": 14531,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
           "sha256": "808e10c8a6ab8deb149ff9b3fb19f447a808094606d712a9ca57fead3552599d"
         },
         {
           "bytes": 11325,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
           "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
         },
         {
           "bytes": 1541,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
           "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
         },
         {
           "bytes": 614,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
           "sha256": "492dedba85da5872f78e6091bcd1fea474d660d35acb4dee964b8aab3f007427"
         },
         {
           "bytes": 197,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
           "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
         },
         {
           "bytes": 10174,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
           "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
         },
         {
           "bytes": 1344,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
           "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
         },
         {
           "bytes": 1023,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
           "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
         },
         {
           "bytes": 1089,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
           "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
         },
         {
           "bytes": 1331,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
           "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
         },
         {
           "bytes": 1081,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
           "sha256": "1b22b049b5267d6dfc23a67bf4a84d8ec04b9fdfb1a51d360e42b4342c8b4154"
         },
         {
           "bytes": 10142,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
           "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
         },
         {
           "bytes": 751,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
           "sha256": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d"
         },
         {
           "bytes": 1056,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
           "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
         },
         {
           "bytes": 1072,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
           "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe"
         },
         {
           "bytes": 1072,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
           "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe"
         },
         {
           "bytes": 1086,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
           "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca"
         },
         {
           "bytes": 1093,
-          "path": "pip-26.2.1.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
+          "path": "pip-26.3.1.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
           "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
         },
         {
@@ -1489,17 +1489,17 @@
           "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
         }
       ],
-      "metadata_sha256": "3a561005822841f2c45f442f6c7a7505172c8c376c9fe274d876c8ac912968cb",
+      "metadata_sha256": "7cfe8627ed0649dc275e12fcfecd0fa3e8c2f30c80008b5b6f92827bf41115d6",
       "name": "pip",
-      "official_metadata_sha256": "4f5abeb5acacd5eaaad5e6982f5721dee3592795e59fc5a4067fcca92eed70e1",
+      "official_metadata_sha256": "bba80d3b44d5680a8ed3b8a432778165efa7c5e5e8414a3c5512e0495ca023a6",
       "source_artifact": {
-        "bytes": 1816632,
-        "filename": "pip-26.2.1-py3-none-any.whl",
+        "bytes": 1951159,
+        "filename": "pip-26.3.1-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "71138adf1f4ca900cdb7d289c21b7494329f2332b6d85f0e1c42108c0384ed3e",
-        "url": "https://files.pythonhosted.org/packages/f3/6e/1736e5b4ae2b778ef2f81c47d797de9f891d4d8acb047a24ca37a60294dd/pip-26.2.1-py3-none-any.whl"
+        "sha256": "5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb",
+        "url": "https://files.pythonhosted.org/packages/81/58/267b69da183283de67d6f1567dca30b7725f556a5a96451a096e426097e4/pip-26.3.1-py3-none-any.whl"
       },
-      "version": "26.2.1"
+      "version": "26.3.1"
     },
     {
       "license_files": [
@@ -1565,41 +1565,41 @@
       "license_files": [
         {
           "bytes": 1089,
-          "path": "platformdirs-4.12.2.dist-info/licenses/LICENSE",
+          "path": "platformdirs-4.16.0.dist-info/licenses/LICENSE",
           "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
         }
       ],
-      "metadata_sha256": "d596922d09b305002a060d65bb2adb9ce752716d0f7c55ae1b47bde95ecab90e",
+      "metadata_sha256": "0b1f221553bbeaecae79f06683c0b08856685899a455aa09d6ba70b3ac973936",
       "name": "platformdirs",
-      "official_metadata_sha256": "9d39a187af85b8b703786082abcab6d8041dc38add8125880880412c0f9eb346",
+      "official_metadata_sha256": "87b4ea9d21e6a8061e42c4ffadbe843f672fb64ed22f78c17a690636011322d5",
       "source_artifact": {
-        "bytes": 32457,
-        "filename": "platformdirs-4.12.2-py3-none-any.whl",
+        "bytes": 95660,
+        "filename": "platformdirs-4.16.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "29dbf06d96c500bc6bdbce75fb0a14d63279c93b1842f97e72a135b33e856983",
-        "url": "https://files.pythonhosted.org/packages/d0/89/446044f33aba0348d35e433f56d12206d010a5281a1df54054d4cfb82388/platformdirs-4.12.2-py3-none-any.whl"
+        "sha256": "b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18",
+        "url": "https://files.pythonhosted.org/packages/f3/6a/0fa5bfa0587d7d9285b6d07bfbd1b27bd73cfd934119bd58998e77550c4d/platformdirs-4.16.0-py3-none-any.whl"
       },
-      "version": "4.12.2"
+      "version": "4.16.0"
     },
     {
       "license_files": [
         {
           "bytes": 1110,
-          "path": "pluggy-1.6.0.dist-info/licenses/LICENSE",
+          "path": "pluggy-1.7.0.dist-info/licenses/LICENSE",
           "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
         }
       ],
-      "metadata_sha256": "7438c35ee25a095eb7416f84b461c2d74425c5e734ad54c3912453c65244e01c",
+      "metadata_sha256": "20ac8237e37f1d6e7e75500cd663015177ba80c1a1a595ff6bae18a539ff8a2c",
       "name": "pluggy",
-      "official_metadata_sha256": "db23d1227f5870da7538b1e29371d9fc9a93b0499989f8e3ef021fdccd75bc8e",
+      "official_metadata_sha256": "9e8f441bba8382eabf6febf386a5b9610cfe0c16b60b96e7b4b1831bd6d96361",
       "source_artifact": {
-        "bytes": 20538,
-        "filename": "pluggy-1.6.0-py3-none-any.whl",
+        "bytes": 27082,
+        "filename": "pluggy-1.7.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746",
-        "url": "https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl"
+        "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+        "url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl"
       },
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "license_files": [
@@ -1675,86 +1675,86 @@
       "license_files": [
         {
           "bytes": 11357,
-          "path": "py_serializable-2.1.0.dist-info/LICENSE",
+          "path": "py_serializable-2.2.0.dist-info/licenses/LICENSE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         }
       ],
-      "metadata_sha256": "37f9f541366de7038094960f301642ed46dc82f3701358542dd8e200bd5bef57",
+      "metadata_sha256": "8f99629ce4dbc99038550aa00d568a129c3db2f7b9c06ab3b588b2aafff6cc94",
       "name": "py-serializable",
-      "official_metadata_sha256": "e1f417456edabbaeff4b7d40d4e1e05017010843f66092bc064bcc301ffe1f63",
+      "official_metadata_sha256": "405e5986a166ae5df1cf66f6ed99b2de5e7da62facceb6144562a116995371aa",
       "source_artifact": {
-        "bytes": 23045,
-        "filename": "py_serializable-2.1.0-py3-none-any.whl",
+        "bytes": 23101,
+        "filename": "py_serializable-2.2.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "b56d5d686b5a03ba4f4db5e769dc32336e142fc3bd4d68a8c25579ebb0a67304",
-        "url": "https://files.pythonhosted.org/packages/9b/bf/7595e817906a29453ba4d99394e781b6fabe55d21f3c15d240f85dd06bb1/py_serializable-2.1.0-py3-none-any.whl"
+        "sha256": "2cce775abc5aac12115f9ff572a145c7276d04a770090334bd4e51ed9c782415",
+        "url": "https://files.pythonhosted.org/packages/7e/56/94f6a9ac81193713e6be0d41c62d6b916b53c814c05d8b3a0d90976db0d6/py_serializable-2.2.0-py3-none-any.whl"
       },
-      "version": "2.1.0"
+      "version": "2.2.0"
     },
     {
       "license_files": [
         {
           "bytes": 11048,
-          "path": "pygments-2.21.0.dist-info/licenses/AUTHORS",
+          "path": "pygments-2.21.1.dist-info/licenses/AUTHORS",
           "sha256": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f"
         },
         {
           "bytes": 1331,
-          "path": "pygments-2.21.0.dist-info/licenses/LICENSE",
+          "path": "pygments-2.21.1.dist-info/licenses/LICENSE",
           "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
         }
       ],
-      "metadata_sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43",
+      "metadata_sha256": "8246351f9f81c8f9e122e8e253d87f5710533b442d3f24e22d06ab2aacc230f7",
       "name": "pygments",
-      "official_metadata_sha256": "330104a10adc8a587e3f98f4e207557125ca0c1d489e129334da5acb2b813a03",
+      "official_metadata_sha256": "e53ef5c920dbe1aaffac800d6c698884ca10e5e9a775c23e5c0a00e8810a7a9c",
       "source_artifact": {
-        "bytes": 1250147,
-        "filename": "pygments-2.21.0-py3-none-any.whl",
+        "bytes": 1256096,
+        "filename": "pygments-2.21.1-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
-        "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl"
+        "sha256": "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6",
+        "url": "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl"
       },
-      "version": "2.21.0"
+      "version": "2.21.1"
     },
     {
       "license_files": [
         {
           "bytes": 4292,
-          "path": "pymdown_extensions-12.1.dist-info/licenses/LICENSE.md",
+          "path": "pymdown_extensions-14.0.1.dist-info/licenses/LICENSE.md",
           "sha256": "e6645f914fbae5bc557419fcafbeab9e375897e8274c54e2b177953e9354f93e"
         }
       ],
-      "metadata_sha256": "d780346efe68684d3d320e86bf3b8464b1f26f85499f2e580d1b999ba46017e1",
+      "metadata_sha256": "f6426fb56539a16979021e20c88ee897a14e32b7d76c1d01c2ad92716b9a486c",
       "name": "pymdown-extensions",
-      "official_metadata_sha256": "4073db68aa75432d3f9212327c7ae28393c718a3ddc82689f3afe95746acef2c",
+      "official_metadata_sha256": "b1840e3fb4dd5efae26140f6c7c0c969fb4b855fcd458316c92c99de2f8f4d55",
       "source_artifact": {
-        "bytes": 277069,
-        "filename": "pymdown_extensions-12.1-py3-none-any.whl",
+        "bytes": 292885,
+        "filename": "pymdown_extensions-14.0.1-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "4a254b771acfcddc6c110a7f4590d818f1f849e2d5aacf69b4b07c8dd2a9700d",
-        "url": "https://files.pythonhosted.org/packages/36/d1/98313da89960a604402266a115311b510254900ff1295ea426403f9423cc/pymdown_extensions-12.1-py3-none-any.whl"
+        "sha256": "1b55d280bae14180ff4f1322202419b21c9d3e3884a61685cbba3ccb16983c83",
+        "url": "https://files.pythonhosted.org/packages/a9/74/1a80db76ce469775a07a1439a0c62d9a950e670319e28905972cc60e4b07/pymdown_extensions-14.0.1-py3-none-any.whl"
       },
-      "version": "12.1"
+      "version": "14.0.1"
     },
     {
       "license_files": [
         {
           "bytes": 1062,
-          "path": "pyparsing-3.3.3.dist-info/licenses/LICENSE",
+          "path": "pyparsing-3.3.4.dist-info/licenses/LICENSE",
           "sha256": "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
         }
       ],
-      "metadata_sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497",
+      "metadata_sha256": "63e3aa96000e8ef1e993ec5b54aaa63b389b6db12d1a7d7c1dac660a7dfdb504",
       "name": "pyparsing",
-      "official_metadata_sha256": "b851d5414eca50b38263f56c00a1fbec80383a26a3ad8e41a204b72cdeee5751",
+      "official_metadata_sha256": "b506b6a1ae84d61d3d9c2c62a18c6432b28a1f497d94f546e5bbad56f26e728f",
       "source_artifact": {
-        "bytes": 126420,
-        "filename": "pyparsing-3.3.3-py3-none-any.whl",
+        "bytes": 124815,
+        "filename": "pyparsing-3.3.4-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
-        "url": "https://files.pythonhosted.org/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl"
+        "sha256": "908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+        "url": "https://files.pythonhosted.org/packages/ec/8b/ce4d6756098c77d74e9a6d7c9c3f705d72c66f9e05f4af7a0305c6a2dbb3/pyparsing-3.3.4-py3-none-any.whl"
       },
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "license_files": [
@@ -1805,41 +1805,46 @@
       "license_files": [
         {
           "bytes": 1088,
-          "path": "pytest_xdist-3.8.0.dist-info/licenses/LICENSE",
+          "path": "pytest_xdist-3.9.0.dist-info/licenses/LICENSE",
           "sha256": "36c15bf831b218a24d122e3b30256b3e1ca285716c24937fe6d8475074ee9032"
         }
       ],
-      "metadata_sha256": "298f16af52794d340c358fc2eb20b054a29db2922f22fea90a35b459ecbcc18f",
+      "metadata_sha256": "1c9d2f8f7a101c120241ba2f070126322512d534db4c57c410766fb419197a16",
       "name": "pytest-xdist",
-      "official_metadata_sha256": "61f60b83ce3a389e5c62d7c15d1a9c339f6e44e2669afadbf0487124c93f07e0",
+      "official_metadata_sha256": "f54fcfe9028bd6aa3999a170586835d35af2f615078d16edf4227f9b82ed7721",
       "source_artifact": {
-        "bytes": 46396,
-        "filename": "pytest_xdist-3.8.0-py3-none-any.whl",
+        "bytes": 48406,
+        "filename": "pytest_xdist-3.9.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "202ca578cfeb7370784a8c33d6d05bc6e13b4f25b5053c30a152269fd10f0b88",
-        "url": "https://files.pythonhosted.org/packages/ca/31/d4e37e9e550c2b92a9cbc2e4d0b7420a27224968580b5a447f420847c975/pytest_xdist-3.8.0-py3-none-any.whl"
+        "sha256": "e382b84c0dbd00d6183b03ca2e10a1f39778e0fadc9f36a50096417bbb577186",
+        "url": "https://files.pythonhosted.org/packages/65/9e/9993bf7c539a34201a31328348358bab41816f938a448eb59f25b31a2f73/pytest_xdist-3.9.0-py3-none-any.whl"
       },
-      "version": "3.8.0"
+      "version": "3.9.0"
     },
     {
       "license_files": [
         {
+          "bytes": 7031,
+          "path": "python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+          "sha256": "56004c45a95e9ee5582ea60f9a7ee42179c8594c7b9c245bbfb4a3445b4af640"
+        },
+        {
           "bytes": 2889,
-          "path": "python_dateutil-2.9.0.post0.dist-info/LICENSE",
+          "path": "python_dateutil-4.0.0.dist-info/licenses/LICENSE",
           "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
         }
       ],
-      "metadata_sha256": "a9d436da322be808332f98d88325998e87cb693a678a9969feb4cfad729a6e93",
+      "metadata_sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
       "name": "python-dateutil",
-      "official_metadata_sha256": "65747bc111eb972ae6f477f211253f21e25738cb7d894ddb80ddd65f620b58a7",
+      "official_metadata_sha256": "b13eb57b123adf7f9268e59818dd21bd119d1c55e0f3a2bcceb7057e37c36436",
       "source_artifact": {
-        "bytes": 229892,
-        "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+        "bytes": 92853,
+        "filename": "python_dateutil-4.0.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
-        "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl"
+        "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+        "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl"
       },
-      "version": "2.9.0.post0"
+      "version": "4.0.0"
     },
     {
       "license_files": [],
@@ -1859,21 +1864,21 @@
       "license_files": [
         {
           "bytes": 1023,
-          "path": "python_discovery-1.6.1.dist-info/licenses/LICENSE",
+          "path": "python_discovery-1.9.15.dist-info/licenses/LICENSE",
           "sha256": "90e25e1faf2a4aaea8d95ee8e7f5738b052a1acc0c9c58068101f931a86bd588"
         }
       ],
-      "metadata_sha256": "fd4e94258896c927fd6e5354988c7b307a0f16b6a25abd5d0b646fcf5cc9fea8",
+      "metadata_sha256": "2fc84ff45e3766b5069e4d2663768acfec7fd3866e1ef0122e6556d1615a2b06",
       "name": "python-discovery",
-      "official_metadata_sha256": "9e5bb9ab5ac72e60072ec157238ddaef24c4fcaf34b50afba0974209d63a045c",
+      "official_metadata_sha256": "f7ca3febe52a172239e4233d5935e4bfc32dc179ced35f9aec83cb6eace8da30",
       "source_artifact": {
-        "bytes": 38664,
-        "filename": "python_discovery-1.6.1-py3-none-any.whl",
+        "bytes": 101520,
+        "filename": "python_discovery-1.9.15-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "d43fcdef879fe795352bd13ccf8d185ba5a9f86f36cfcd00529f596e737442b3",
-        "url": "https://files.pythonhosted.org/packages/16/7d/e9ffbadfbf89c93848412d04594135c4ae8c1d37d9e053b9c3ed718fabc4/python_discovery-1.6.1-py3-none-any.whl"
+        "sha256": "00d778df9a6305af0e7dbbe86a5c383f9e6e7480e847b4d7fa0b7675f4c4a63f",
+        "url": "https://files.pythonhosted.org/packages/8c/3e/143a040cc5e561e405a4843c36bfd69a6918eb5467bb901b1a0d7c39788f/python_discovery-1.9.15-py3-none-any.whl"
       },
-      "version": "1.6.1"
+      "version": "1.9.15"
     },
     {
       "license_files": [
@@ -1899,21 +1904,21 @@
       "license_files": [
         {
           "bytes": 1101,
-          "path": "pyyaml-6.0.4.dist-info/licenses/LICENSE",
+          "path": "pyyaml-6.0.5.dist-info/licenses/LICENSE",
           "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
         }
       ],
-      "metadata_sha256": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760",
+      "metadata_sha256": "a1784fe204710a47f24ede2e0416a0a809f65d254aa8ed3b21cd125cbab5164a",
       "name": "pyyaml",
-      "official_metadata_sha256": "45e5d23e958fbc6502a0e96777921072545f2f2fb9978d27ef1a1ce9c180f765",
+      "official_metadata_sha256": "11dea82ce4df2c17f2faed651462bc2a7e74a35f126c6f6144e36255acd53447",
       "source_artifact": {
-        "bytes": 838459,
-        "filename": "pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 839453,
+        "filename": "pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "50588147ab2c6a59b5f990a4905db80899a6c2bd197e046a6201f1e67587e794",
-        "url": "https://files.pythonhosted.org/packages/70/f2/f280d52f22f6d9853517d02495c02fbf4c80214fae8ca498efa8605013da/pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "7ff4001d34d9ff63ad938638843db68848258d6c7f5d3590b2fd95ace847002e",
+        "url": "https://files.pythonhosted.org/packages/6d/02/123fb71a562339d0d384f474ebd0020cf4abb4520716ba5e68b52aa69a43/pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "6.0.4"
+      "version": "6.0.5"
     },
     {
       "license_files": [
@@ -2119,41 +2124,41 @@
       "license_files": [
         {
           "bytes": 1057,
-          "path": "rpds_py-2026.6.3.dist-info/licenses/LICENSE",
+          "path": "rpds_py-2026.9.1.dist-info/licenses/LICENSE",
           "sha256": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
         }
       ],
-      "metadata_sha256": "f8be7b17da3980b2c48596941411a43c70ac41b1e2d530aa531f2c15eab2eb1c",
+      "metadata_sha256": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
       "name": "rpds-py",
-      "official_metadata_sha256": "fff1fa33d84392d5684f0c1a40fc23f0a2027113c966498a1f64614bc83b02c2",
+      "official_metadata_sha256": "93808b9ff27aabe26d9a4f03b28422d1d05c3fb8716d88f3826e7ddf4b0b258b",
       "source_artifact": {
-        "bytes": 365678,
-        "filename": "rpds_py-2026.6.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "bytes": 370794,
+        "filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "acac386b453c2516111b50985d60ce46e7fadb5ea71ae7b25f4c946935bf27cf",
-        "url": "https://files.pythonhosted.org/packages/57/d7/fe978efc2ae50abe48eb7464668ea99f53c010c60aeebb7b35ad27f23661/rpds_py-2026.6.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+        "sha256": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
+        "url": "https://files.pythonhosted.org/packages/a0/36/76fab39973ee11e7f9f357c55138197bb01c86f6502cb76487e3b4f42db0/rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
       },
-      "version": "2026.6.3"
+      "version": "2026.9.1"
     },
     {
       "license_files": [
         {
-          "bytes": 20731,
-          "path": "ruff-0.16.10.dist-info/licenses/LICENSE",
-          "sha256": "2597d854122b77ddc71971564ca2350a37608575ce324adc5650a2b2051c8f18"
+          "bytes": 20802,
+          "path": "ruff-0.17.8.dist-info/licenses/LICENSE",
+          "sha256": "f8cefa12192e013795946d1156753043cf70aeaf21995c2e0679e6abb7bed54e"
         }
       ],
-      "metadata_sha256": "2f914c8907d59fc48255be1689e1edca6679a52962fa321fb6ddea08b4a25046",
+      "metadata_sha256": "59311f8665d2121e807d36d0fe38f6e81fd9006941d2a6caf519ddb266b53f44",
       "name": "ruff",
-      "official_metadata_sha256": "e213637986ba1840e0db26cf41367fd5e4bdf0888e0d148ffd8a3b9a2a75a2f0",
+      "official_metadata_sha256": "3b7352428dc5f6c4a38ec2c8b96a30b020c3de4bd749cf5983fa8b35f8bafb9b",
       "source_artifact": {
-        "bytes": 10387968,
-        "filename": "ruff-0.16.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "bytes": 10681754,
+        "filename": "ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "f33f43a864a8483eebd160e713336c8bab02c934feaff0a33cf5ccb41546d09a",
-        "url": "https://files.pythonhosted.org/packages/e4/03/17234145f302a645a123e8c3bb2411ecf4669fbc350de3b0d803230a1729/ruff-0.16.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+        "sha256": "c7bd5ecaa7d7546b337e0219be60a935b1bb9ef390fa337c7879b691bc022824",
+        "url": "https://files.pythonhosted.org/packages/7e/b2/8c90754ea9ee2adb2b91b2fcf9f38f5e2ca85b8f71c9dbc41f0c01c2fccb/ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
       },
-      "version": "0.16.10"
+      "version": "0.17.8"
     },
     {
       "license_files": [
@@ -2198,47 +2203,47 @@
     {
       "license_files": [
         {
-          "bytes": 2815,
-          "path": "stevedore-5.9.1.dist-info/licenses/AUTHORS",
-          "sha256": "4106ff4e10912be02fcd6931e6c3c41bd6b145938e1359c2b8144ad25d15cd48"
+          "bytes": 2860,
+          "path": "stevedore-5.10.0.dist-info/licenses/AUTHORS",
+          "sha256": "98ca7d18500d131b111a5a006a77a7187d04958e1c8dcb9d6bba595146f70b24"
         },
         {
           "bytes": 11358,
-          "path": "stevedore-5.9.1.dist-info/licenses/LICENSE",
+          "path": "stevedore-5.10.0.dist-info/licenses/LICENSE",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
         }
       ],
-      "metadata_sha256": "96c8d2d90ab8173cd5cbf5045b8dec06bff69286059bda12d4755201b5ceea82",
+      "metadata_sha256": "4ff758cc7c759a7047a7bf8e2dfbeacfc4cfe221752d5e8985b36d21f253adb4",
       "name": "stevedore",
-      "official_metadata_sha256": "a3376442bf571cf4c83b6bfcec76b05558a6bf04b7ea06403a6d12f2e125cd52",
+      "official_metadata_sha256": "14cf6cfc370a15cb407e3939acc873f41d424a5b32ced22b51ee3bc6eb192dd8",
       "source_artifact": {
-        "bytes": 54931,
-        "filename": "stevedore-5.9.1-py3-none-any.whl",
+        "bytes": 56789,
+        "filename": "stevedore-5.10.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "5c8ff3a9f336cc1a06ac0f597bc79d11a2f950bfd32e290ca56b5a301fafafbf",
-        "url": "https://files.pythonhosted.org/packages/c5/97/bba6e7ec2f5498b9dcb7b1b6400086b80ae5a8ebaff4b25e8c8add75f439/stevedore-5.9.1-py3-none-any.whl"
+        "sha256": "47c48dc09e75933106c1bba0a7690eef3b5acecdb807df6d47cc40b2532fa927",
+        "url": "https://files.pythonhosted.org/packages/10/78/918aaff2864a8829d061db40acb9da04c89e5c3a01d65932b34432ebd78b/stevedore-5.10.0-py3-none-any.whl"
       },
-      "version": "5.9.1"
+      "version": "5.10.0"
     },
     {
       "license_files": [
         {
           "bytes": 1072,
-          "path": "tomli-2.4.1.dist-info/licenses/LICENSE",
+          "path": "tomli-2.5.0.dist-info/licenses/LICENSE",
           "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe"
         }
       ],
-      "metadata_sha256": "1428a97e0c90b9ed2958e9e487db976c4c450932f7334630aebb5bc04e01aa59",
+      "metadata_sha256": "0d7d3b46cb99dac60216978cebca446f9ec3a21fd3e1f9650086a2e373654e27",
       "name": "tomli",
-      "official_metadata_sha256": "6cb47d67050f8aaebc5b8ee648fdc4d92ca376fcaefde0536557781e689767d8",
+      "official_metadata_sha256": "db3dcc9ba38b7c7fe8021b68b66112b8df90840ca826acfa55b3698f76992eb1",
       "source_artifact": {
-        "bytes": 251628,
-        "filename": "tomli-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 283595,
+        "filename": "tomli-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "f3c6818a1a86dd6dca7ddcaaf76947d5ba31aecc28cb1b67009a5877c9a64f3f",
-        "url": "https://files.pythonhosted.org/packages/10/8f/d3ddb16c5a4befdf31a23307f72828686ab2096f068eaf56631e136c1fdd/tomli-2.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "5d8bac3d603c97e6854424e5b2b5b741bdbde387e09f162fb0446812b4a8362b",
+        "url": "https://files.pythonhosted.org/packages/c0/d7/494fd1f0c37a621f1ad9975c2efadb523e8101f144ed6edb2e7fe64738f2/tomli-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "2.4.1"
+      "version": "2.5.0"
     },
     {
       "license_files": [
@@ -2264,81 +2269,81 @@
       "license_files": [
         {
           "bytes": 1062,
-          "path": "tomlkit-0.15.1.dist-info/licenses/LICENSE",
+          "path": "tomlkit-0.15.3.dist-info/licenses/LICENSE",
           "sha256": "f2f9b460ba719da6626add264d3782f275a4ff7aab677beda08b330911e23adb"
         }
       ],
-      "metadata_sha256": "752d0210341ae500e12ae384ebb8c287a76a00cbac2d41eb86aba2622dabaaad",
+      "metadata_sha256": "e140cb7ec3b37111d8bcf4628b75e6eaa12b6a414f5ecda2c142d29945a35567",
       "name": "tomlkit",
-      "official_metadata_sha256": "1fbf5e091a2fa4aec078b995db1ba7dc341fd28746895eb9b910442b1558c0cb",
+      "official_metadata_sha256": "dec36defa9111b00274150f8fb9467ef526f33a3d2c9a99d6f7a600d23c04ed6",
       "source_artifact": {
-        "bytes": 49449,
-        "filename": "tomlkit-0.15.1-py3-none-any.whl",
+        "bytes": 55467,
+        "filename": "tomlkit-0.15.3-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "177a05aece5a8ca5266fd3c448abb47b8d352f09d477d3ca8332db4d89b24304",
-        "url": "https://files.pythonhosted.org/packages/13/bc/8c13eb66537dce1d2bd3a57132902f38d0e7f5bb46fa9f4daed9fe9d76ee/tomlkit-0.15.1-py3-none-any.whl"
+        "sha256": "a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1",
+        "url": "https://files.pythonhosted.org/packages/c3/49/6b0a22e69c844c0b18cb66c206bdd791693d0cf845badc5f84e6448f2192/tomlkit-0.15.3-py3-none-any.whl"
       },
-      "version": "0.15.1"
+      "version": "0.15.3"
     },
     {
       "license_files": [
         {
           "bytes": 12657,
-          "path": "types_jsonschema-4.26.0.20260518.dist-info/licenses/LICENSE",
+          "path": "types_jsonschema-4.26.0.20261220.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
-      "metadata_sha256": "7af18c9d3615313f0ac672f074ca2e53c3db69613a802ff7935d90dbeba56063",
+      "metadata_sha256": "131f2ca58313908d7c0761b57cceecbf007ee0e662c909d358c935bd014b8ff2",
       "name": "types-jsonschema",
-      "official_metadata_sha256": "a7e3d4e8754ff32224627d3b22b8a8f792beeea7d7d278540a22f044a6cdbed3",
+      "official_metadata_sha256": "c35587c6bb89faf48ec522e1eb7c8c9857e30a5f14d5b094c3ec410908365f29",
       "source_artifact": {
-        "bytes": 16072,
-        "filename": "types_jsonschema-4.26.0.20260518-py3-none-any.whl",
+        "bytes": 16160,
+        "filename": "types_jsonschema-4.26.0.20261220-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "30b30a518c7fe335df85c919fcbcc631b69c03d4a4b5b632fa916bea03065307",
-        "url": "https://files.pythonhosted.org/packages/07/d5/134f8a147dcecda10db7f60cfc6af0578a25a5c53c87b3907a64385e0184/types_jsonschema-4.26.0.20260518-py3-none-any.whl"
+        "sha256": "00cf3bb9c38d969e0c467a8679d7f85cc1dd0a1054b6e15ed98aad461ec1cf3e",
+        "url": "https://files.pythonhosted.org/packages/3a/c3/692d33668b7479ed5d78b3d563df8ea6c9fb48f087fe6c53df33c19363dc/types_jsonschema-4.26.0.20261220-py3-none-any.whl"
       },
-      "version": "4.26.0.20260518"
+      "version": "4.26.0.20261220"
     },
     {
       "license_files": [
         {
           "bytes": 12657,
-          "path": "types_markdown-3.10.2.20260712.dist-info/licenses/LICENSE",
+          "path": "types_markdown-3.11.4.20261217.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
-      "metadata_sha256": "fee42e3e71c4a1e1637f0d7a2b30231a5ac535eb5668d684f7c79f657051a0d3",
+      "metadata_sha256": "a037e57f15df8fb865630d3c0209a821ebfc32ce39710bbf7cf02f7e09ee68de",
       "name": "types-markdown",
-      "official_metadata_sha256": "05a624369983613f07ce7c10fa79d82fd6fe716235c7a9c6781c511a47d52655",
+      "official_metadata_sha256": "f2a3368896f9d76a170eb7a6564f1dbdf18abd3b9a16f496190b3490237b113a",
       "source_artifact": {
-        "bytes": 25842,
-        "filename": "types_markdown-3.10.2.20260712-py3-none-any.whl",
+        "bytes": 26669,
+        "filename": "types_markdown-3.11.4.20261217-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "a551ddedde46e0eaca7059aa3d0e42db71afe2b53d8b58f72f2de63f3284f625",
-        "url": "https://files.pythonhosted.org/packages/9f/ea/a8dc2c8977870d27b8b44c4ba2952d765f9d39626e42d0083c871c1c1ebf/types_markdown-3.10.2.20260712-py3-none-any.whl"
+        "sha256": "83e15b373a7cd43455451aca26963b6bb140996d1d0e8cbfb8f4e52363e7f7d4",
+        "url": "https://files.pythonhosted.org/packages/7b/14/07c6d90aa856be585f84ed650f74d08266d685163bc3bbe41be0a14ae999/types_markdown-3.11.4.20261217-py3-none-any.whl"
       },
-      "version": "3.10.2.20260712"
+      "version": "3.11.4.20261217"
     },
     {
       "license_files": [
         {
           "bytes": 12657,
-          "path": "types_pyyaml-6.0.12.20260906.dist-info/licenses/LICENSE",
+          "path": "types_pyyaml-6.0.12.20261220.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
-      "metadata_sha256": "88dbaba05733416a205eda9779181559f23ead8be650dfdbb887dd3bd0fbd428",
+      "metadata_sha256": "0a9f56b395ce978c8514886683483d38cc7450c2bc2731ca47d98751dfc49c52",
       "name": "types-pyyaml",
-      "official_metadata_sha256": "da608cd3a1450d972d4f89e3a2734cfe86038bf4089b806884772508e79dce63",
+      "official_metadata_sha256": "21eff81afcd5979d12f3517bbc518900c9f1d2d738a654e35a993e8e3e471a28",
       "source_artifact": {
-        "bytes": 21282,
-        "filename": "types_pyyaml-6.0.12.20260906-py3-none-any.whl",
+        "bytes": 21498,
+        "filename": "types_pyyaml-6.0.12.20261220-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "bca893ff0d51df5c9053137d5d0e6ccd36e939a196356f1d5c16372422f5137b",
-        "url": "https://files.pythonhosted.org/packages/15/c0/fc0644b7ddcfb969e95845837143cb5173ddd6e06ee4ba5fc493cd9329b7/types_pyyaml-6.0.12.20260906-py3-none-any.whl"
+        "sha256": "d64bf06d1c034cfbf3c9abebefdb3df3432511e21703a2225322b1d7f973feee",
+        "url": "https://files.pythonhosted.org/packages/36/78/3c3a46c49bddee9391e86f327088e5a052f188d47f92b5e1b91a7f82ab3f/types_pyyaml-6.0.12.20261220-py3-none-any.whl"
       },
-      "version": "6.0.12.20260906"
+      "version": "6.0.12.20261220"
     },
     {
       "license_files": [
@@ -2364,26 +2369,26 @@
       "license_files": [
         {
           "bytes": 625,
-          "path": "tzdata-2026.4.dist-info/licenses/LICENSE",
+          "path": "tzdata-2026.6.dist-info/licenses/LICENSE",
           "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46"
         },
         {
           "bytes": 11357,
-          "path": "tzdata-2026.4.dist-info/licenses/licenses/LICENSE_APACHE",
+          "path": "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         }
       ],
-      "metadata_sha256": "b022fde14c390c66d53c9cbccf614ebfa7224c453b1b5bec11f2923beaa7c96a",
+      "metadata_sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
       "name": "tzdata",
-      "official_metadata_sha256": "47765f2d72ad6d2568e3717c8ac15292dfa6e06cd89b3cd2cb15643cf42b3218",
+      "official_metadata_sha256": "82888ae1ccdc2ed984ce983353520631122c4504e5af2dc40b8eddf8398206a0",
       "source_artifact": {
-        "bytes": 347494,
-        "filename": "tzdata-2026.4-py2.py3-none-any.whl",
+        "bytes": 348210,
+        "filename": "tzdata-2026.6-py2.py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "c2169a8b0a7a5e9674da5a135ccdfb2b3e671b333ed9fed17b41f73c34476e81",
-        "url": "https://files.pythonhosted.org/packages/f9/bc/8737e8d54cf51106118039b83f485a4783112fab49ea9d044b234978a46e/tzdata-2026.4-py2.py3-none-any.whl"
+        "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+        "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl"
       },
-      "version": "2026.4"
+      "version": "2026.6"
     },
     {
       "license_files": [
@@ -2409,96 +2414,101 @@
       "license_files": [
         {
           "bytes": 1093,
-          "path": "urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+          "path": "urllib3-2.8.1.dist-info/licenses/LICENSE.txt",
           "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
         }
       ],
-      "metadata_sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
+      "metadata_sha256": "8d8b17e8dc39bab931424002d4d59ebdb82dd623f177a5971710c911baa90e6d",
       "name": "urllib3",
-      "official_metadata_sha256": "5315e7401db3cacccd0c2ce5daf81f752a9cc3614b18c37f2b79930b7159ce2f",
+      "official_metadata_sha256": "a73cff8456371554504cf24fa3ab7ccf44b0d0f0db6492f99c12ae0187a8fdf0",
       "source_artifact": {
-        "bytes": 135717,
-        "filename": "urllib3-2.8.0-py3-none-any.whl",
+        "bytes": 137362,
+        "filename": "urllib3-2.8.1-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
-        "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl"
+        "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+        "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl"
       },
-      "version": "2.8.0"
+      "version": "2.8.1"
     },
     {
       "license_files": [
         {
           "bytes": 11357,
-          "path": "uv-0.13.13.dist-info/licenses/LICENSE-APACHE",
+          "path": "uv-0.14.0.dist-info/licenses/LICENSE-APACHE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         },
         {
           "bytes": 1108,
-          "path": "uv-0.13.13.dist-info/licenses/LICENSE-MIT",
+          "path": "uv-0.14.0.dist-info/licenses/LICENSE-MIT",
           "sha256": "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3"
         }
       ],
-      "metadata_sha256": "60615349144472ae9ed416e73846bd3aafb956776731d358ff7eea22e0ee01fc",
+      "metadata_sha256": "3f1bf2465244ff64c068d686788604d83d735668a8a60708a9dba5ed502503b1",
       "name": "uv",
-      "official_metadata_sha256": "338d0d0635da51143bdfcbb906232da73c317aa7111a41d769e031b7f354845a",
+      "official_metadata_sha256": "5a9e3e9d3118ca6c0d54abf40477654e71a572ce89cbb2fa5e5c79f1c534e0b4",
       "source_artifact": {
-        "bytes": 17864788,
-        "filename": "uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "bytes": 17846710,
+        "filename": "uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "282acd989aab172885143c209d8ecf3b5cce1d38a8756f243567853039f26dde",
-        "url": "https://files.pythonhosted.org/packages/98/42/8826fee580a06e9f8dff54ea832cd742f802f1d0e8e8472b3326b2b487ef/uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        "sha256": "db600d1278ae358b79cad74f956e1e147a9d234303dbf67c2749bb9f0446bb66",
+        "url": "https://files.pythonhosted.org/packages/82/2e/71128f4d8235d7d82560f0c9ab305f26880a2122e4402f464dff7aae14f1/uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
       },
-      "version": "0.13.13"
+      "version": "0.14.0"
     },
     {
       "license_files": [
         {
           "bytes": 1077,
-          "path": "virtualenv-21.14.13.dist-info/licenses/LICENSE",
+          "path": "virtualenv-21.19.0.dist-info/licenses/LICENSE",
           "sha256": "38ef740a641ff08df082680e98ab30d09badccee9e5fb686bce21212f3a663f0"
         },
         {
-          "bytes": 2846,
-          "path": "virtualenv-21.14.13.dist-info/licenses/THIRD-PARTY-NOTICES.md",
-          "sha256": "edcfad5b7c374e6af94d1c3ddb069bed087ba6f573664fb5fb2da5c9cc240d24"
+          "bytes": 2777,
+          "path": "virtualenv-21.19.0.dist-info/licenses/THIRD-PARTY-NOTICES.md",
+          "sha256": "f46a73bfede09b35fe795c6937d37b27bc9729ffd7a86856c6526440424742f5"
         }
       ],
-      "metadata_sha256": "04bde9388cb7cc849a66229330fa04a83052f86e653ea4a9ee71da387f850a19",
+      "metadata_sha256": "650c523d0c8e1d660c63190563b103849a66fd07517a08537227e164ede08b64",
       "name": "virtualenv",
-      "official_metadata_sha256": "04bde9388cb7cc849a66229330fa04a83052f86e653ea4a9ee71da387f850a19",
+      "official_metadata_sha256": "a87c63d3f96c9c42aac453774458cc0ebd412ee437d4daf949ea022a6e161603",
       "source_artifact": {
-        "bytes": 5557094,
-        "filename": "virtualenv-21.14.13-py3-none-any.whl",
+        "bytes": 3015050,
+        "filename": "virtualenv-21.19.0-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "5fbb04138a4861580b78ba9110d529a26bc48fcc93c8ec36bc0202eeed96a788",
-        "url": "https://files.pythonhosted.org/packages/bb/a9/c10d8a44a29fb94a18b43fdf11f38caca53ae7c9406f11a72b1cb8f624f1/virtualenv-21.14.13-py3-none-any.whl"
+        "sha256": "184ab6a8b4653ad148ab9bedab2c8b5c79c83736b3a7ece1d5c629780cccbb5b",
+        "url": "https://files.pythonhosted.org/packages/03/a2/03d05e41314b1367e214637e4a0fd1d9da95f419fe79207302cb6f5635ea/virtualenv-21.19.0-py3-none-any.whl"
       },
-      "version": "21.14.13"
+      "version": "21.19.0"
     },
     {
       "license_files": [
         {
+          "bytes": 2683,
+          "path": "watchdog-7.1.1.dist-info/licenses/AUTHORS",
+          "sha256": "f3a6812b4b91e5c1c9e4218d159a82965bf4d27c845dc2b174947062bdd9c8fb"
+        },
+        {
           "bytes": 703,
-          "path": "watchdog-6.0.0.dist-info/COPYING",
-          "sha256": "39f081828db6f94c70123fa4fb30c1bce3e215a8fdece53a49991fe076a69c08"
+          "path": "watchdog-7.1.1.dist-info/licenses/COPYING",
+          "sha256": "8dfd87df299f156db7dd6387dd025f914568419b10db3e074d224e67d7621d2d"
         },
         {
           "bytes": 11358,
-          "path": "watchdog-6.0.0.dist-info/LICENSE",
+          "path": "watchdog-7.1.1.dist-info/licenses/LICENSE",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
         }
       ],
-      "metadata_sha256": "ecfde023047e7761dce06d4488abcede89e398399961a052f2fccb39b001e279",
+      "metadata_sha256": "f96d72e98e45da68e77ae7e865466ce36ab81cc623007eeb58b394ec9ca1887c",
       "name": "watchdog",
-      "official_metadata_sha256": "098f7743bb57d276f218724edf624a627b484485408238c60ec7acae104b90f9",
+      "official_metadata_sha256": "7dba1e686787aef594249f06dac1a2dbbae7bfdfe87279575440bed004b3b43f",
       "source_artifact": {
-        "bytes": 79078,
-        "filename": "watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl",
+        "bytes": 116071,
+        "filename": "watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "20ffe5b202af80ab4266dcd3e91aae72bf2da48c0d33bdb15c66658e685e94e2",
-        "url": "https://files.pythonhosted.org/packages/b5/e8/dbf020b4d98251a9860752a094d09a65e1b436ad181faf929983f697048f/watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl"
+        "sha256": "32b4c6b7fa0700782756b9faf868071c2a95249bbce48df5c3e0840b98fe8af5",
+        "url": "https://files.pythonhosted.org/packages/2a/71/982ce908118adf7c876b0946099a0cbff5cd4e22cf7ddd96ca22290df632/watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl"
       },
-      "version": "6.0.0"
+      "version": "7.1.1"
     },
     {
       "license_files": [

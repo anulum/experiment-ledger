@@ -50,12 +50,12 @@ class NativeSource(NamedTuple):
 
 NATIVE_SOURCES = {
     "uv": NativeSource(
-        "https://github.com/astral-sh/uv/releases/download/0.13.13/"
+        "https://github.com/astral-sh/uv/releases/download/0.14.0/"
         "uv-x86_64-unknown-linux-gnu.tar.gz",
-        17316400,
-        "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9",
-        38980848,
-        "fda5e412160c585c039bea2c455e43e7d1897f9894a2a76e5f6530fd8be7f313",
+        17300110,
+        "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9",
+        38861440,
+        "e930174cfb1365088be3adfe0c11fc34bf7416696210a38d696fc028c9b0d001",
         "uv-x86_64-unknown-linux-gnu/uv",
     ),
     "actionlint": NativeSource(
