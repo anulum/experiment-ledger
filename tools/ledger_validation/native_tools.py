@@ -77,13 +77,13 @@ NATIVE_SOURCES = {
         "gitleaks",
     ),
     "shellcheck": NativeSource(
-        "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/"
-        "shellcheck-v0.11.0.linux.x86_64.tar.gz",
-        3773312,
-        "b7af85e41cc99489dcc21d66c6d5f3685138f06d34651e6d34b42ec6d54fe6f6",
-        16213136,
-        "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b",
-        "shellcheck-v0.11.0/shellcheck",
+        "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/"
+        "shellcheck-v0.12.0.linux.x86_64.tar.gz",
+        2030480,
+        "11b3672390576d2dc9d7172d52d51a90f917100b07e0f840a1a96bcc6bc9294e",
+        8360400,
+        "2e1c33d3178d2638978618a20bdb9d0dc099899d2570d91a6f5cc37224aece46",
+        "shellcheck-v0.12.0/shellcheck",
     ),
 }
 

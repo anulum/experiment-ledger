@@ -23,7 +23,7 @@ from .metadata import inventory_bytes
 from .native_tools import NATIVE_SOURCES
 
 SELECTIONS = "dependency-source-selections.json"
-SELECTION_SHA256 = "aabb7508e1a0bfec8204c93f08d42c913d49ccd56e484538722df08795796cc2"
+SELECTION_SHA256 = "4a8bff473f14474a06cc19596841d73f7d3256f224acc5789940ffbd4350aaf8"
 PROVENANCE = "dependency-provenance.json"
 
 
@@ -136,7 +136,7 @@ def provenance_bytes(root: Path) -> bytes:
     active native descriptors derive from their owning bootstrap source pins.
     """
     inventory_bytes(root)
-    if platform.python_version() != "3.13.16":
+    if platform.python_version() != "3.13.18":
         raise CheckFailure("dependency_interpreter_mismatch", PROVENANCE)
     raw, value = read_object(root, SELECTIONS, 1048576)
     if hashlib.sha256(raw).hexdigest() != SELECTION_SHA256:
@@ -180,8 +180,8 @@ def provenance_bytes(root: Path) -> bytes:
     output = {
         "schema_revision": "experiment_ledger.local-development-provenance.v1",
         "lock_sha256": lock_sha,
-        "python": "3.13.16",
-        "supported_range": ">=3.13.16,<3.14",
+        "python": "3.13.18",
+        "supported_range": ">=3.13.18,<3.14",
         "packages": records,
         "native_tools": [native[name] for name in sorted(native)],
         "security_audit": selected["security_audit"],

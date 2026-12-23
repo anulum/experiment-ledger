@@ -15,10 +15,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "EXPERIMENT-LEDGER",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
     "development_lock_sha256": "fb5b204d022b859fe77b5c6d298ec5d1cd1eee09289b5e9ff43d574041635f55",
-    "supported_range": ">=3.13.16,<3.14"
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

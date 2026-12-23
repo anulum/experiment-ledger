@@ -24,13 +24,13 @@ jobs:
     if: ${{ github.event_name == 'pull_request' || github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
     steps:
       - name: Read source
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
       - name: Prepare owned report directory
         run: mkdir -p .tool-cache/scorecard
       - name: Read-only repository assessment
-        uses: docker://ghcr.io/ossf/scorecard-action@sha256:2dd6a6d60100f78ef24e14a47941d0087a524b4d3642041558239b1c6097c941
+        uses: docker://ghcr.io/ossf/scorecard-action@sha256:7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b
         env:
           INPUT_RESULTS_FILE: .tool-cache/scorecard/results.json
           INPUT_RESULTS_FORMAT: json

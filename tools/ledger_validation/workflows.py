@@ -18,20 +18,20 @@ from .inputs import CheckFailure, Json, read_bytes
 
 type Yaml = str | list[Yaml] | dict[str, Yaml]
 
-CHECKOUT = "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd"
-PYTHON = "actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405"
-CODEQL = "github/codeql-action/{}@0d579ffd059c29b07949a3cce3983f0780820c98"
+CHECKOUT = "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
+PYTHON = "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+CODEQL = "github/codeql-action/{}@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"
 CODEQL_ARCHIVE = ".tool-cache/codeql/codeql-bundle-python-linux64.tar.zst"
 CODEQL_DOWNLOAD = (
     "mkdir -p .tool-cache/codeql\n"
     "test ! -e .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst\n"
     "test ! -L .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst\n"
-    "curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 120 --retry 2 --retry-max-time 180 --max-filesize 111165259 --output .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.1/codeql-bundle-python-linux64.tar.zst\n"
-    "printf '%s  %s\\n' ea86393c6c812542ae5a3a7122bcc760873707a50b25cc47d2fd7cfd514b0cb0 .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst | sha256sum --check --strict"
+    "curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 120 --retry 2 --retry-max-time 180 --max-filesize 111376644 --output .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-python-linux64.tar.zst\n"
+    "printf '%s  %s\\n' b64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8 .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst | sha256sum --check --strict"
 )
 SCORECARD = (
     "docker://ghcr.io/ossf/scorecard-action@sha256:"
-    "2dd6a6d60100f78ef24e14a47941d0087a524b4d3642041558239b1c6097c941"
+    "7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b"
 )
 SCORECARD_EVENT = (
     "${{ github.event_name == 'pull_request' || "
@@ -45,7 +45,7 @@ DEVELOPMENT_ENVIRONMENT = {
 BOOTSTRAP = "python -S tools/bootstrap_native_tools.py --root . --only uv --download --json"
 INSTALL = (
     "mkdir -p .tool-cache/tmp\n"
-    ".tool-cache/native/uv/uv venv --python 3.13.16 --no-python-downloads .venv\n"
+    ".tool-cache/native/uv/uv venv --python 3.13.18 --no-python-downloads .venv\n"
     ".tool-cache/native/uv/uv pip sync --python .venv/bin/python --require-hashes "
     "--build-constraints requirements-dev.txt --link-mode hardlink requirements-dev.txt\n"
     "make native-tools"
@@ -148,7 +148,7 @@ def _expected_jobs(stem: str) -> dict[str, Json]:
         job: _job(
             [
                 checkout,
-                _action(PYTHON, {"python-version": "3.13.16"}),
+                _action(PYTHON, {"python-version": "3.13.18"}),
                 {"run": BOOTSTRAP},
                 {"run": INSTALL},
                 {"run": command},
@@ -160,7 +160,7 @@ def _expected_jobs(stem: str) -> dict[str, Json]:
         # The read-only documentation job uploads the site it built; the one job that publishes deploys it after
         # that job, for a push to main only.
         # The pins stay inline so that no reviewed source-pattern finding above this point moves.
-        upload_pages = "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
+        upload_pages = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
         deploy_pages = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
         cast(list[Json], jobs[job]["steps"]).append(
             _action(upload_pages, {"path": ".tool-cache/documentation", "retention-days": "7"})

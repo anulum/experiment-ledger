@@ -25,11 +25,11 @@ SOURCE_DISPOSITIONS = {
         "ELINFRA-SAST-PROCESS-001",
     ),
     "tools/ledger_validation/native_tools.py": (
-        "b7cc62793092767401622ed9a406573ec01275dac45793ec65530a0a44909235",
+        "1858016e6566e9b55c3786afbc3900f6266c33362013d5605db8d03bb0f8345b",
         "ELINFRA-SAST-NATIVE-001",
     ),
     "tools/ledger_validation/workflows.py": (
-        "2fd74549de32de2ce60a7bd92838c98cd99d5df44596c881566d7499422c0061",
+        "4345fbb0c70cb43a61edeed20f21c707ba5a387f5eaf000e42557e4d59fe9ee8",
         "ELINFRA-SAST-WORKFLOW-001",
     ),
 }

@@ -112,8 +112,8 @@ def test_complete_actual_graph_is_read_only(root: Path) -> None:
         ("ci", "${{ always() }}", "${{ success() }}"),
         ("ci", "needs: [validation]", "needs: []"),
         ("ci", "persist-credentials: false", "persist-credentials: true"),
-        ("ci", "de0fac2e4500dabe0009e67214ff5f5447ce83dd", "v6"),
-        ("ci", "python-version: '3.13.16'", "python-version: '3.13'"),
+        ("ci", "3d3c42e5aac5ba805825da76410c181273ba90b1", "v6"),
+        ("ci", "python-version: '3.13.18'", "python-version: '3.13'"),
         ("ci", "--only uv --download", "--only actionlint --download"),
         ("ci", "--require-hashes ", ""),
         ("ci", "--build-constraints requirements-dev.txt ", ""),
@@ -129,7 +129,7 @@ def test_complete_actual_graph_is_read_only(root: Path) -> None:
         ("scorecard", "INPUT_PUBLISH_RESULTS: 'false'", "INPUT_PUBLISH_RESULTS: 'true'"),
         (
             "scorecard",
-            "@sha256:2dd6a6d60100f78ef24e14a47941d0087a524b4d3642041558239b1c6097c941",
+            "@sha256:7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b",
             ":v2.4.3",
         ),
         ("scorecard", "INPUT_RESULTS_FORMAT: json", "INPUT_RESULTS_FORMAT: sarif"),
@@ -154,7 +154,7 @@ def test_complete_actual_graph_is_read_only(root: Path) -> None:
         ),
         (
             "codeql",
-            "ea86393c6c812542ae5a3a7122bcc760873707a50b25cc47d2fd7cfd514b0cb0",
+            "b64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8",
             "0000000000000000000000000000000000000000000000000000000000000000",
         ),
         ("codeql", "--proto-redir '=https'", "--proto-redir '=all'"),

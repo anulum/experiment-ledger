@@ -77,8 +77,8 @@ def inventory_bytes(root: Path) -> bytes:
         "validation_profile": PROFILE,
         "tooling_python": {
             "design_baseline": "3.13",
-            "actual_version": "3.13.16",
-            "supported_range": ">=3.13.16,<3.14",
+            "actual_version": "3.13.18",
+            "supported_range": ">=3.13.18,<3.14",
             "development_lock_sha256": hashlib.sha256(lock).hexdigest(),
         },
         "domain_runtime_dependencies": [],

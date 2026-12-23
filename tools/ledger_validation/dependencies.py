@@ -75,9 +75,9 @@ def verify(root: Path) -> None:
     if provenance.get("lock_sha256") != _digest(lock_text.encode("utf-8")):
         raise CheckFailure("dependency_lock_binding_mismatch", PROVENANCE)
     actual_python = platform.python_version()
-    if provenance.get("python") != actual_python or actual_python != "3.13.16":
+    if provenance.get("python") != actual_python or actual_python != "3.13.18":
         raise CheckFailure("dependency_interpreter_mismatch", PROVENANCE)
-    if provenance.get("supported_range") != ">=3.13.16,<3.14":
+    if provenance.get("supported_range") != ">=3.13.18,<3.14":
         raise CheckFailure("dependency_interpreter_range_mismatch", PROVENANCE)
     records = provenance.get("packages")
     if not isinstance(records, list):

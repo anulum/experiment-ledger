@@ -165,7 +165,7 @@ def test_rebound_metadata_does_not_reauthor_the_reviewed_source_lock(root: Path)
 
 
 def test_actual_other_interpreter_is_refused(root: Path) -> None:
-    """The real Ubuntu system Python cannot masquerade as the selected3.13.16 runtime."""
+    """The real Ubuntu system Python cannot masquerade as the selected3.13.18 runtime."""
     assert Path("/usr/bin/python3.12").is_file()
     _failure(_invoke(root, alternate_python=True), "dependency_interpreter_mismatch")
 
