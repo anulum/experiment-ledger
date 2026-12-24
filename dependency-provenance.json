@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "a4535a58c6e3735eb8cda81b506befb93a7154e1cef69a4bb8fdc2ebd5879954",
+  "lock_sha256": "0b368b122271033265af7946506f98970200f9e4b7c95443c72a5b4e606d91b8",
   "native_tools": [
     {
       "artifact_sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
@@ -386,24 +386,24 @@
       "license_files": [
         {
           "bytes": 641,
-          "path": "chardet-7.7.0.dist-info/licenses/LICENSE",
+          "path": "chardet-7.8.0.dist-info/licenses/LICENSE",
           "sha256": "0d4cf67e7a26e9957b8948e7dfc0e380e61b427a94b061e618889aba89bb9616"
         }
       ],
       "license_label": null,
-      "metadata_sha256": "1989d603002276a861d8c4f996bbd83dcad728458cafe0c9252abae1c467891c",
+      "metadata_sha256": "76caa9f99f8128fe20b871f7382b9223b4853447c4397d5a795db87abbab407f",
       "name": "chardet",
-      "official_metadata_sha256": "7140489dbdcc577de995fae6e520153f70dfa7c1e90fd6a32e50d7451b29f826",
+      "official_metadata_sha256": "edc6fb3b28b1b673e0cc731da73c46e9b120ec008db5d1be6968bc05013c6fc8",
       "requires_dist": [],
       "role": "transitive",
       "source_artifact": {
-        "bytes": 1658830,
-        "filename": "chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 1814773,
+        "filename": "chardet-7.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "c519c10c315a675bcfd4b55c0e0de1859ca5a39881d8f69750500102c2fc5d2f",
-        "url": "https://files.pythonhosted.org/packages/ca/04/0b5fd38375ae182cec6446dd3121aaff5ae18fd12b98b10161a58b720db9/chardet-7.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "c0dd665e0c3143aa9679587913d44acd3836d372342a2d966e1dd549ee304421",
+        "url": "https://files.pythonhosted.org/packages/40/a6/89eddba04049953d9b74fc4cbcee6b9abd247e9e57905703637cdb9fa21c/chardet-7.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "version": "7.7.0"
+      "version": "7.8.0"
     },
     {
       "license_classifiers": [],
@@ -3661,7 +3661,7 @@
   },
   "source_selection": {
     "path": "dependency-source-selections.json",
-    "sha256": "0248d8f00f05bcd8a37938c01ea57fe70fd773923d16a3a8185325f5d68f7c7b"
+    "sha256": "e430d53c26d287cbda0e0a864ca3acdda3b0bd99824d73856584562daa42cea3"
   },
   "supported_range": ">=3.13.18,<3.14"
 }
