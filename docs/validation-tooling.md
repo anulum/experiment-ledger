@@ -54,7 +54,7 @@ JSON declarations are limited to 65,536 original bytes and the lock to 1,048,576
 make provenance
 ```
 
-Native Git enrols tracked files, including deleted tracked paths, and nonignored untracked files. The checker validates complete project notices, conflicting SPDX identifiers, strict source JSON and exact ownership sidecars. Fixed selected-source digests preserve the original AGPL licence texts, branding bytes and REUSE policy. Existing top-level `SPDX-License-Identifier` and `spdx_license_identifier` JSON ownership values must agree with their sidecar; nested component licences retain their separate meaning.
+Native Git enrols tracked files, including deleted tracked paths, and nonignored untracked files. The checker validates complete project notices, conflicting SPDX identifiers, strict source JSON and exact ownership sidecars. The end year of a notice is any year from 2026 to the current one in UTC, the same in both of its lines and in both records of a sidecar. Fixed selected-source digests preserve the original AGPL licence texts, branding bytes and REUSE policy. Existing top-level `SPDX-License-Identifier` and `spdx_license_identifier` JSON ownership values must agree with their sidecar; nested component licences retain their separate meaning.
 
 Text sources are bounded at 1,048,576 bytes, source sidecars at 8,192 bytes and selected binary assets at their exact original lengths and digests. Missing required source, sidecar or Git input yields unavailable. Additional third-party material needs explicit source policy that preserves its ownership. The Make target also runs native REUSE classification.
 

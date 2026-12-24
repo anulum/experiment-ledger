@@ -11,16 +11,18 @@
 import hashlib
 import re
 import subprocess
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .inputs import CheckFailure, read_bytes, read_object
 from .provenance_policy import (
     BINARY_LENGTHS,
     BINARY_SOURCES,
-    HEADER,
+    FIRST_END_YEAR,
     LICENCE_SHA256,
     REUSE_SHA256,
-    SIDECAR,
+    header,
+    sidecar,
 )
 
 REQUIRED = frozenset(
@@ -90,13 +92,16 @@ def maintained_sources(root: Path) -> tuple[str, ...]:
     return names
 
 
-def verify(root: Path) -> None:
+def verify(root: Path, *, now: datetime | None = None) -> None:
     """Verify selected licence originals, project headers and JSON sidecars.
 
     Parameters
     ----------
     root : Path
         Actual local repository with maintained source material.
+    now : datetime.datetime or None, optional
+        Aware instant whose UTC year is the last accepted end year of a notice,
+        or None for the current time. The first accepted end year is 2026.
 
     Raises
     ------
@@ -110,6 +115,8 @@ def verify(root: Path) -> None:
     copyright adjudication, filesystem-race, packaging or full inventory
     qualification. Additional third-party material needs explicit source policy.
     """
+    last = (datetime.now(UTC) if now is None else now.astimezone(UTC)).year
+    years = range(FIRST_END_YEAR, last + 1)
     names = maintained_sources(root)
     for name in names:
         raw = read_bytes(root, name, BINARY_LENGTHS.get(name, 1048576))
@@ -123,7 +130,7 @@ def verify(root: Path) -> None:
             _, document = read_object(root, name, 1048576)
             if name + ".license" not in names:
                 raise CheckFailure("json_sidecar_unavailable", name, unavailable=True)
-            if read_bytes(root, name + ".license", 8192) != SIDECAR:
+            if read_bytes(root, name + ".license", 8192) not in map(sidecar, years):
                 raise CheckFailure("json_sidecar_mismatch", name)
             for field in ("SPDX-" + "License-Identifier", "spdx_license_identifier"):
                 if field in document and document[field] != "AGPL-3.0-or-later":
@@ -137,12 +144,15 @@ def verify(root: Path) -> None:
             except UnicodeError as error:
                 raise CheckFailure("source_text_invalid", name) from error
             lines = text.splitlines()
-            expected = (
-                ["<!--", *HEADER, "-->"] if name.endswith(".md") else ["# " + x for x in HEADER]
-            )
-            if lines[: len(expected)] != expected:
+            notices = [
+                ["<!--", *header(year), "-->"]
+                if name.endswith(".md")
+                else ["# " + field for field in header(year)]
+                for year in years
+            ]
+            if not any(lines[: len(notice)] == notice for notice in notices):
                 raise CheckFailure("source_header_mismatch", name)
-            for line in lines[len(expected) :]:
+            for line in lines[9 if name.endswith(".md") else 7 :]:
                 identifier = re.fullmatch(r"(?:# )?SPDX-" + r"License-Identifier: (.+)", line)
                 if identifier and identifier[1] != "AGPL-3.0-or-later":
                     raise CheckFailure("conflicting_spdx", name)

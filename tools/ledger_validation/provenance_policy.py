@@ -8,27 +8,7 @@
 
 """Selected original licence, asset and project notice identities."""
 
-HEADER = [
-    "SPDX-" + "License-Identifier: AGPL-3.0-or-later",
-    "Commercial license available",
-    "© Concepts 1996–2026 Miroslav Šotek. All rights reserved.",
-    "© Code 2020–2026 Miroslav Šotek. All rights reserved.",
-    "ORCID: 0009-0009-3560-0851",
-    "Contact: www.anulum.li | protoscience@anulum.li",
-    "EXPERIMENT-LEDGER — repository identity and validation foundation",
-]
-SIDECAR = (
-    "\n".join(
-        [
-            *HEADER,
-            "SPDX-"
-            + "FileCopyrightText: 1996-2026 Miroslav Šotek <protoscience@anulum.li> (concepts)",
-            "SPDX-" + "FileCopyrightText: 2020-2026 Miroslav Šotek <protoscience@anulum.li> (code)",
-        ]
-    )
-    + "\n"
-).encode("utf-8")
-
+FIRST_END_YEAR = 2026
 LICENCE_SHA256 = "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee"
 REUSE_SHA256 = "379962e45b03097575268b59c04cbc25593111c8bfced06ffae9d9093a1c090e"
 BINARY_SOURCES = {
@@ -104,3 +84,49 @@ BINARY_LENGTHS = {
     "docs/assets/sc_neurocore_studio_workflow.svg": 8253,
     "docs/assets/sc_neurocore_target_state.svg": 21705,
 }
+
+
+def header(year: int) -> list[str]:
+    """Return the seven lines of the project notice.
+
+    Parameters
+    ----------
+    year : int
+        End year of both lines.
+
+    Returns
+    -------
+    list[str]
+        Notice lines without a comment prefix.
+    """
+    return [
+        "SPDX-" + "License-Identifier: AGPL-3.0-or-later",
+        "Commercial license available",
+        f"© Concepts 1996–{year} Miroslav Šotek. All rights reserved.",
+        f"© Code 2020–{year} Miroslav Šotek. All rights reserved.",
+        "ORCID: 0009-0009-3560-0851",
+        "Contact: www.anulum.li | protoscience@anulum.li",
+        "EXPERIMENT-LEDGER — repository identity and validation foundation",
+    ]
+
+
+def sidecar(year: int) -> bytes:
+    """Return the complete ownership sidecar of a JSON source.
+
+    Parameters
+    ----------
+    year : int
+        End year of both lines.
+
+    Returns
+    -------
+    bytes
+        Notice and copyright records in UTF-8.
+    """
+    lines = [
+        *header(year),
+        "SPDX-"
+        + f"FileCopyrightText: 1996-{year} Miroslav Šotek <protoscience@anulum.li> (concepts)",
+        "SPDX-" + f"FileCopyrightText: 2020-{year} Miroslav Šotek <protoscience@anulum.li> (code)",
+    ]
+    return ("\n".join(lines) + "\n").encode("utf-8")

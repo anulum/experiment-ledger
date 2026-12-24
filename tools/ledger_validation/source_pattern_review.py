@@ -17,7 +17,7 @@ from .provenance import maintained_sources
 
 SOURCE_DISPOSITIONS = {
     "tools/ledger_validation/provenance.py": (
-        "0f61acec653869cea1468e4a7329a5e6c555e947467940364aba3169414679e2",
+        "be4bc97d584b53663e2c9fa17d1f983721278163480a4273f303c59b63256d3a",
         "ELINFRA-SAST-GIT-001",
     ),
     "tools/ledger_validation/processes.py": (
@@ -40,9 +40,9 @@ FINDING_DIGESTS = frozenset(
         "ec6fc0b816e99c500b027ef4d47553aa027a76052edc0b73a1054006e539e182",  # B310 native_tools.py:195
         "9264e6ae37c93e78ac93aa746bf21fb14496509deea522d3f3bc4f3a60277b31",  # B404 processes.py:14
         "149bd792f74b55aa2344d2b2148250a46a8d02557a3354446352cfa1fea37523",  # B603 processes.py:78
-        "6925020b56748a2f483cb4c64ba8fe298ee85618b763a4a72d8d803007aee4fc",  # B404 provenance.py:13
-        "d83b92c68ebd779e3e7ce8eb8f8b72f2e19454911865daf807b3c5651be3777d",  # B607 provenance.py:65
-        "ddff81084988918312211a5340414e967b3435fa6f6d5ca9763c0570210abd14",  # B603 provenance.py:65
+        "52262bca1e11312ff412a279aeea603be9325560562e13788474748be20ef226",  # B404 provenance.py:13
+        "691f359d3396a8ab62b4326cbd3efe51f324d8546e8989e5755275af69d1488e",  # B607 provenance.py:67
+        "50239d8582d1aed1b9a0373cf9ae22a0f7387b4c0f4ce15a92f7bec43d64e964",  # B603 provenance.py:67
         "12aafddd0a64e6528b131a5e13cd722c37836e372d41aa87c8de07776fd1c0dd",  # B105 workflows.py:136
         "fc1c1d896fd856659a72a3c28d4d2321d8840721b43f80905163a345c17847c1",  # B105 workflows.py:137
     }

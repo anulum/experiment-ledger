@@ -59,5 +59,6 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - The dependency chain is up to date: the development lock moves python-discovery to 1.9.16. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves chardet to 7.8.0. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 - The page on the validation tooling says that every locked package is selected from its published wheel; it no longer names a source build of REUSE 6.2.0.
+- The source check accepts a notice whose end year is any year from 2026 to the current one, in UTC.
 
 No runtime or release is available.
