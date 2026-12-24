@@ -61,6 +61,14 @@ def test_complete_declarations_are_checked_without_mutation(root: Path) -> None:
     assert _snapshot(root) == before
 
 
+def test_descriptor_and_schema_name_no_unpublished_document() -> None:
+    """Refuse a return of the field that named a document no reader can obtain."""
+    schema = json.loads((SOURCE / "schemas/repository-domain.schema.json").read_bytes())
+    assert "validation_profile" not in json.loads((SOURCE / "repository-domain.json").read_bytes())
+    assert "validation_profile" not in schema["properties"]
+    assert "validation_profile" not in schema["required"]
+
+
 @pytest.mark.parametrize(
     ("field", "value"),
     [
@@ -76,10 +84,7 @@ def test_complete_declarations_are_checked_without_mutation(root: Path) -> None:
         (("planned_owned_schema_ids",), ["foreign.record.v1"]),
         (("domain_runtime_dependencies",), ["a-runtime-package"]),
         (("unexpected",), True),
-        (("validation_profile", "id"), "another-profile"),
-        (("validation_profile", "revision"), "2026-01-01"),
-        (("validation_profile", "standard_sha256"), "0" * 64),
-        (("validation_profile", "profile_sha256"), "0" * 64),
+        (("validation_profile",), {"id": "another-profile"}),
         (("tooling_python", "actual_version"), "3.14.7"),
         (("tooling_python", "supported_range"), ">=3"),
         (("tooling_python", "development_lock_sha256"), "0" * 64),

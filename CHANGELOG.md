@@ -62,3 +62,4 @@ EXPERIMENT-LEDGER — repository identity and validation foundation
 - The source check accepts a notice whose end year is any year from 2026 to the current one, in UTC.
 
 No runtime or release is available.
+- `repository-domain.json` and its schema no longer have the field `validation_profile`. It named a document that is not published, so no reader could check it. A descriptor that still carries the field is refused.

@@ -15,13 +15,7 @@ from typing import Final
 
 from .inputs import CheckFailure, Json, read_bytes, read_object
 
-SCHEMA_SHA256: Final = "b993ab868e2112257b9d1d3db003bfb7255e818468337a8b06a7703c28e66fee"
-PROFILE: Final[dict[str, Json]] = {
-    "id": "gotm.enterprise-repository-tier0.local-scaffold",
-    "revision": "2026-10-04",
-    "standard_sha256": "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c",
-    "profile_sha256": "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c",
-}
+SCHEMA_SHA256: Final = "f4f8a1e5026cb923aa54e023191248e1554394d0a774c3b27735ae27cde96914"
 PLANNED_FORMATS: Final[list[Json]] = [
     "experiment_ledger.quantum_amendment.v1",
     "experiment_ledger.quantum_prereg.v1",
@@ -74,7 +68,6 @@ def inventory_bytes(root: Path) -> bytes:
         "claims": [],
         "qualified_owned_schema_ids": [],
         "planned_owned_schema_ids": PLANNED_FORMATS,
-        "validation_profile": PROFILE,
         "tooling_python": {
             "design_baseline": "3.13",
             "actual_version": "3.13.18",
