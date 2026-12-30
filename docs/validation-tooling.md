@@ -106,7 +106,7 @@ The Linux x86-64 releases are actionlint 1.7.12, Gitleaks 8.30.1 and ShellCheck 
 
 The first CI installer step runs `python -S tools/bootstrap_native_tools.py --root . --only uv --download --json`, using the selected Python standard library before any development packages exist. Both environment creation and hash-locked installation invoke that verified native uv path; Python auto-downloads are disabled. Installed compatibility checks verify the same native installer before execution. The bootstrap verifies cached executable bytes and does not retry a failed archive or executable digest through another source. No setup-uv action or restored installer cache is used.
 
-Existing invalid, nonexecutable or nonregular destinations are preserved and refused. Downloads have a 15-second socket timeout and a bound on compressed bytes read. Repository hooks verify native identities, and CI installation recipes bootstrap the selected originals before running those hooks. Downloaded tools retain their upstream licences.
+Existing invalid, nonexecutable or nonregular destinations are preserved and refused. Downloads have a 15-second socket timeout and a bound on compressed bytes read. A request is repeated up to four times, after 1, 2, 4 and 8 seconds, when the connection is refused or lost or the answer is 408, 429, 500, 502, 503 or 504; every other answer fails at once. Repository hooks verify native identities, and CI installation recipes bootstrap the selected originals before running those hooks. Downloaded tools retain their upstream licences.
 
 ## Native quality gates and retained advisories
 

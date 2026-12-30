@@ -25,19 +25,19 @@ SOURCE_DISPOSITIONS = {
         "ELINFRA-SAST-PROCESS-001",
     ),
     "tools/ledger_validation/native_tools.py": (
-        "1858016e6566e9b55c3786afbc3900f6266c33362013d5605db8d03bb0f8345b",
+        "15f08320f4aa72d060b21639856e547256cc694bd4e74638d5b996bb27a3ed2e",
         "ELINFRA-SAST-NATIVE-001",
     ),
     "tools/ledger_validation/workflows.py": (
-        "4345fbb0c70cb43a61edeed20f21c707ba5a387f5eaf000e42557e4d59fe9ee8",
+        "1a99bff33c284ebb3093d841ca504a5aeeacc717ebab6c2b3dbf0b89636aed41",
         "ELINFRA-SAST-WORKFLOW-001",
     ),
 }
 
 FINDING_DIGESTS = frozenset(
     {
-        "0244c490886e17b37c1ba1d5e7c54598231d306530502d7a9b18623ba79abbae",  # B101 native_tools.py:146
-        "ec6fc0b816e99c500b027ef4d47553aa027a76052edc0b73a1054006e539e182",  # B310 native_tools.py:195
+        "1720660ea8094b5893b63f18bdaf55e6d37925f2a667497efdd83f405738655e",  # B101 native_tools.py:188
+        "50deac77bea535be81cd509701bb80b925e6a32db13b810367b3a3e7a2358a2e",  # B310 native_tools.py:128
         "9264e6ae37c93e78ac93aa746bf21fb14496509deea522d3f3bc4f3a60277b31",  # B404 processes.py:14
         "149bd792f74b55aa2344d2b2148250a46a8d02557a3354446352cfa1fea37523",  # B603 processes.py:78
         "52262bca1e11312ff412a279aeea603be9325560562e13788474748be20ef226",  # B404 provenance.py:13

@@ -13,6 +13,7 @@ import io
 import os
 import tarfile
 import tempfile
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -86,6 +87,47 @@ NATIVE_SOURCES = {
         "shellcheck-v0.12.0/shellcheck",
     ),
 }
+
+
+PASSING_ANSWERS = frozenset({408, 429, 500, 502, 503, 504})
+
+
+def retrieve(source: NativeSource) -> bytes:
+    """Read an original archive, asking again while its server is away for a moment.
+
+    Parameters
+    ----------
+    source : NativeSource
+        Address and length of the archive.
+
+    Returns
+    -------
+    bytes
+        Received bytes, at most one more than the selected length. Their identity is not checked here.
+
+    Raises
+    ------
+    OSError
+        When the server refuses the file, or when the last of five attempts got no answer either.
+    """
+    for pause in (1, 2, 4, 8):
+        try:
+            return _attempt(source)
+        except urllib.error.HTTPError as error:
+            error.close()
+            if error.code not in PASSING_ANSWERS:
+                raise
+        except OSError:
+            pass  # no connection, or one that was lost
+        time.sleep(pause)
+    return _attempt(source)
+
+
+def _attempt(source: NativeSource) -> bytes:
+    """Read the archive once."""
+    with urllib.request.urlopen(source.url, timeout=15) as response:
+        received: bytes = response.read(source.archive_bytes + 1)
+    return received
 
 
 def verify_binary(name: str, raw: bytes) -> None:
@@ -174,7 +216,8 @@ def ensure_tool(root: Path, name: str, *, download: bool = False) -> None:
     Notes
     -----
     Downloads have a finite socket timeout and read at most one byte beyond
-    the original archive length. The caller's ordinary network proxy settings
+    the original archive length. A server that is away for a moment is asked
+    again, see ``retrieve``. The caller's ordinary network proxy settings
     apply. The reviewed originals are never executed by this bootstrap.
     """
     root = root.resolve()
@@ -192,8 +235,7 @@ def ensure_tool(root: Path, name: str, *, download: bool = False) -> None:
         raise CheckFailure("native_tool_unavailable", name, unavailable=True)
     try:
         destination.parent.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(source.url, timeout=15) as response:
-            binary = unpack_archive(name, response.read(source.archive_bytes + 1))
+        binary = unpack_archive(name, retrieve(source))
         with tempfile.TemporaryDirectory(dir=destination.parent) as scratch:
             temporary = Path(scratch) / name
             temporary.write_bytes(binary)

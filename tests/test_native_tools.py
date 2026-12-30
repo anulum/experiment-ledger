@@ -8,12 +8,20 @@
 
 """Qualify real selected native originals, cache refusals and explicit HTTPS bootstrap."""
 
+import hashlib
 import json
 import os
+import socket
 import subprocess
 import sys
-import urllib.request
+import time
+import urllib.error
+from collections.abc import Iterator
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Thread
 from typing import cast
 
 import pytest
@@ -21,7 +29,9 @@ import pytest
 from ledger_validation.inputs import CheckFailure, Json
 from ledger_validation.native_tools import (
     NATIVE_SOURCES,
+    NativeSource,
     ensure_tool,
+    retrieve,
     unpack_archive,
     verify_binary,
 )
@@ -78,8 +88,7 @@ def archives() -> dict[str, bytes]:
     """
     originals = {}
     for name, source in NATIVE_SOURCES.items():
-        with urllib.request.urlopen(source.url, timeout=15) as response:
-            raw = response.read(source.archive_bytes + 1)
+        raw = retrieve(source)
         verify_binary(name, unpack_archive(name, raw))
         originals[name] = raw
     return originals
@@ -189,6 +198,97 @@ def test_actual_unavailable_https_proxy_cannot_produce_tool_bytes(tmp_path: Path
     report = _invoke(tmp_path, "--download", "--only", "actionlint", unavailable_proxy=True)
     assert report["exit_code"] == 3
     assert list((tmp_path / ".tool-cache/native/actionlint").iterdir()) == []
+
+
+CONTENT = b"the complete archive"
+
+
+@contextmanager
+def _server(*statuses: int, port: int = 0) -> Iterator[tuple[NativeSource, list[str]]]:
+    """Serve these answers in turn, the last one for good, and list the requested paths."""
+    requests: list[str] = []
+
+    class Handler(BaseHTTPRequestHandler):
+        """Answer with the next status and send the content only with a 200."""
+
+        def do_GET(self) -> None:
+            """Send one answer."""
+            status = statuses[min(len(requests), len(statuses) - 1)]
+            requests.append(self.path)
+            body = CONTENT if status == 200 else b"not the archive"
+            self.send_response(status)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, format: str, *args: object) -> None:
+            """Keep the test output free of the server's own lines."""
+
+    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    thread = Thread(target=server.serve_forever)
+    thread.start()
+    try:
+        yield _local(server.server_port), requests
+    finally:
+        server.shutdown()
+        thread.join()
+        server.server_close()
+
+
+def _local(port: int) -> NativeSource:
+    """Describe the file of the local server; an archive has no other place in these tests."""
+    identity = hashlib.sha256(CONTENT).hexdigest()
+    size = len(CONTENT)
+    return NativeSource(f"http://127.0.0.1:{port}/file", size, identity, size, identity, "file")
+
+
+def test_a_download_outlasts_a_server_that_is_unavailable_twice() -> None:
+    """Repeat the request after two answers with 503 and return the complete file only."""
+    with _server(503, 503, 200) as (source, requests):
+        assert retrieve(source) == CONTENT
+    assert len(requests) == 3
+
+
+def test_a_download_outlasts_a_refused_connection() -> None:
+    """Ask again while nothing listens on the port, and return the file once the server is there."""
+    started = time.monotonic()
+    with socket.socket() as held, ThreadPoolExecutor(1) as pool:
+        held.bind(("127.0.0.1", 0))
+        port = held.getsockname()[1]
+        result = pool.submit(retrieve, _local(port))
+        time.sleep(0.5)
+        held.close()
+        with _server(200, port=port) as (_, requests):
+            assert result.result() == CONTENT
+    assert len(requests) == 1
+    assert time.monotonic() - started >= 1  # the pause that follows a refused first attempt
+
+
+def test_a_download_outlasts_a_lost_connection() -> None:
+    """Ask again after a server that took the connection and closed it without an answer."""
+    with ThreadPoolExecutor(1) as pool:
+        with socket.create_server(("127.0.0.1", 0)) as first:
+            first.settimeout(CHILD_SECONDS)
+            port = first.getsockname()[1]
+            result = pool.submit(retrieve, _local(port))
+            first.accept()[0].close()
+        with _server(200, port=port) as (_, requests):
+            assert result.result() == CONTENT
+    assert len(requests) == 1
+
+
+def test_a_download_of_a_missing_file_fails_at_once() -> None:
+    """Ask once for a file that the server does not have."""
+    with _server(404) as (source, requests), pytest.raises(urllib.error.HTTPError) as refused:
+        retrieve(source)
+    assert refused.value.code == 404
+    assert len(requests) == 1
+
+
+def test_a_download_reads_one_byte_beyond_the_selected_length() -> None:
+    """A longer file comes back longer than its description, so its identity check refuses it."""
+    with _server(200) as (source, _):
+        assert retrieve(source._replace(archive_bytes=3)) == CONTENT[:4]
 
 
 def test_public_api_rejects_unclassified_tools(tmp_path: Path) -> None:

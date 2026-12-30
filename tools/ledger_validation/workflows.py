@@ -26,7 +26,7 @@ CODEQL_DOWNLOAD = (
     "mkdir -p .tool-cache/codeql\n"
     "test ! -e .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst\n"
     "test ! -L .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst\n"
-    "curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 120 --retry 2 --retry-max-time 180 --max-filesize 111376644 --output .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-python-linux64.tar.zst\n"
+    "curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 120 --retry 2 --retry-connrefused --retry-max-time 180 --max-filesize 111376644 --output .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-python-linux64.tar.zst\n"
     "printf '%s  %s\\n' b64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8 .tool-cache/codeql/codeql-bundle-python-linux64.tar.zst | sha256sum --check --strict"
 )
 SCORECARD = (

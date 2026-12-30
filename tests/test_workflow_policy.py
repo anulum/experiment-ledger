@@ -160,6 +160,7 @@ def test_complete_actual_graph_is_read_only(root: Path) -> None:
             "0000000000000000000000000000000000000000000000000000000000000000",
         ),
         ("codeql", "--proto-redir '=https'", "--proto-redir '=all'"),
+        ("codeql", "--retry-connrefused ", ""),
         ("codeql", "--retry-max-time 180", "--retry-max-time 1800"),
         (
             "codeql",

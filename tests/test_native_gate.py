@@ -20,6 +20,7 @@ import pytest
 from ledger_validation.execution import verify_sources
 from ledger_validation.inputs import Json
 from ledger_validation.preflight import run_check
+from ledger_validation.validation_profile import commands
 
 from .provenance_support import CHILD_SECONDS, SOURCE, source_files
 
@@ -156,6 +157,15 @@ def test_real_dependency_advisory_audit_is_complete_and_preserved() -> None:
     dependencies = cast(list[Json], report["dependencies"])
     assert len(dependencies) == 104
     assert all(isinstance(item, dict) and item["vulns"] == [] for item in dependencies)
+
+
+def test_the_advisory_audit_reads_every_committed_lock() -> None:
+    """Name each lock in the strict audit, and accept no advisory by name."""
+    command = commands(SOURCE)["dependency_vulnerabilities"]
+    named = [command[at + 1] for at, word in enumerate(command) if word == "-r"]
+    assert named == sorted(path.name for path in SOURCE.glob("requirements*.txt"))
+    assert "--strict" in command
+    assert "--ignore-vuln" not in command
 
 
 def test_real_advisory_service_unavailability_cannot_qualify(root: Path) -> None:
