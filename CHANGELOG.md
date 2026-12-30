@@ -67,3 +67,4 @@ No runtime or release is available.
 - The licence badge of the README leads to the SPDX page of the licence.
 - The dependency chain is up to date: the development lock moves coverage to 7.18.1 and webcolors to 26.12.1. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves pymdown-extensions to 14.1. The reviewed source selections and the regenerated dependency receipt record what moved, and every pinned digest follows the changed files.
+- `REUSE.toml` says why a path has another licence than the repository, and cites the recorded decision of the rights holder for the marks, the emblem and the logos.
